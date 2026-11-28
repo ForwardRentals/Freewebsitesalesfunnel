@@ -2,6 +2,53 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "what-should-a-gym-or-yoga-studio-website-have",
+    title: "What Should a Gym or Yoga Studio Website Have?",
+    description:
+      "What a gym, yoga or fitness studio website needs to turn visitors into first visits: a live schedule, clear pricing, an intro offer, coaches and local search.",
+    date: "2026-11-28",
+    excerpt:
+      "Someone choosing where to train wants your schedule, your prices and what a first class costs. Here's what a gym or studio website needs, in order of importance.",
+    body: `
+<p>A gym or yoga studio website needs to answer three questions in the first thirty seconds: what's on and when, what does it cost, and what happens on my first visit? Everything else (the story, the coaches, the photos) supports those answers. Here's the checklist I use when I build sites for gyms and studios.</p>
+
+<h2>1. A schedule that's always current</h2>
+<p>A PDF timetable or a screenshot from Instagram goes stale the moment a class changes. If you use a booking platform like Mindbody, Momence or Glofox, embed its schedule right on your site so changes show up automatically. Make sure the schedule is real text on the page, not just an image, so it works on a phone and Google can read it.</p>
+
+<h2>2. A first-visit offer people can't miss</h2>
+<p>Most people choosing a studio want to try before they commit. Put your intro deal (a free trial class, a first-week pass, a discounted class pack) near the top of the home page and again at the end of every page. Say exactly what it includes, whether they need to book ahead, and what to bring.</p>
+
+<h2>3. Pricing laid out side by side</h2>
+<p>Hiding prices behind "contact us" makes people suspect the worst. Show drop-in, class packs and memberships next to each other, with what each includes. If your terms matter (a minimum commitment, a cancellation notice period, a freeze policy), state them plainly. Honest terms are a selling point.</p>
+
+<h2>4. Answer the nervous-beginner questions</h2>
+<p>Many people never walk in because they're worried about looking out of place. A short FAQ or "your first class" page does a lot of work:</p>
+<ul>
+<li>Do I need experience or my own mat or equipment?</li>
+<li>What should I wear, and where do I park?</li>
+<li>How big are classes, and is there a beginner option?</li>
+<li>Are there change rooms and showers?</li>
+<li>What if I need to cancel a booking?</li>
+</ul>
+
+<h2>5. Real coaches and real photos</h2>
+<p>People pick the instructor as much as the studio. Give each coach a short bio, their style, and a genuine photo. Add photos of the actual space, in decent light, with people in class (with their permission). Compress them so the site still loads quickly; <a href="/blog/why-is-my-website-slow-on-phones/">here's why speed on phones matters</a>. If shooting photos isn't your thing, photography and video are add-ons I offer.</p>
+
+<h2>6. Make joining easy</h2>
+<p>Every page should have one obvious next step: book a class, claim the intro offer or call. Put a tap-to-call number and a "Book now" button in the header. If you want bookings, class packs or memberships handled on your own site rather than sending people elsewhere, look at <a href="/online-booking-website/">online booking</a>, and see <a href="/blog/how-do-i-add-online-booking-to-my-small-business-website/">how to add it to your website</a>. Selling merchandise, gift cards or packs online is possible too, as an upgrade.</p>
+
+<h2>7. Show up when people search locally</h2>
+<p>Searches like "yoga near me" or "gym in Squamish" are answered with a map of three businesses first, so your Google Business Profile matters as much as your site. Pick the most specific primary category (for example, yoga studio rather than just gym), keep your hours and holiday hours current, add real photos, and make sure your name, address and phone match your website exactly. The <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC</a> walks through it, and <a href="/blog/how-do-i-get-more-google-reviews-for-my-small-business/">this guide to getting more reviews</a> helps with the thing members read most. If you haven't yet, <a href="/blog/how-do-i-verify-my-google-business-profile/">verify your profile</a> first.</p>
+<p>On your website, mention your town and the neighbourhoods you draw from in plain sentences, and give each main offering (yoga, strength classes, kids' programs, personal training) its own page so Google has a clear match for each search.</p>
+
+<h2>8. Follow up with people who ask</h2>
+<p>Someone who fills in a form asking about memberships is warm for a day or two. Reply quickly, and keep a simple record of who asked and when. A <a href="/website-with-crm/">built-in CRM</a> can log every enquiry and remind you to follow up. If you email promotions or newsletters, make sure you have permission first; here are the <a href="/blog/can-i-email-customers-without-permission-canada-casl/">CASL basics</a>.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish, and I build custom, hand-coded websites for Canadian small businesses for free. If you keep it, it's $9/month for the first three months and $13/month after that (or $89/year), month-to-month, cancel any time, and you own the code. Booking, a CRM, a domain and email at your own address, and online sales are available as add-ons. You can see what I put on a <a href="/free-website-for-fitness-studios/">gym or fitness studio site</a>, or browse the <a href="/add-ons/">add-ons</a>. No pressure either way.</p>
+`,
+  },
+  {
     slug: "can-i-hide-my-home-address-on-google-business-profile",
     title: "Can I Hide My Home Address on Google Business Profile?",
     description:
