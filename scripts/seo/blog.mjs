@@ -2,6 +2,57 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "what-should-a-massage-physio-clinic-website-have",
+    title: "What Should a Massage or Physio Clinic Website Have?",
+    description:
+      "What a massage, physio or wellness clinic website needs to turn searchers into booked patients: practitioners, services, direct billing, booking and privacy.",
+    date: "2026-11-29",
+    excerpt:
+      "Someone with a sore back wants to know who they'll see, what you treat, whether you direct-bill and how to book. Here's what a clinic website needs, in order.",
+    body: `
+<p>A massage, physio or wellness clinic website needs to answer four questions quickly: who will I see, what do you treat, do you direct-bill my insurance, and how do I book? If a visitor finds those in under a minute on their phone, they usually book. If they have to hunt, they go to the next clinic in the search results. Here's the checklist I use for clinic sites.</p>
+
+<h2>1. Practitioner pages with real photos</h2>
+<p>People choose a practitioner, not just a clinic. Give each person their own page or section with a genuine photo, credentials, areas of focus, and a "book with [name]" button. Keep the bio human: what they like to treat and how a first visit feels. If you have a team, list who is accepting new patients.</p>
+
+<h2>2. A page for each service or condition</h2>
+<p>Google matches pages to searches. "Massage therapy" on one catch-all page won't compete with a dedicated page for, say, deep tissue massage, prenatal massage, or physiotherapy for ankle sprains. Give each main service its own page covering what it is, who it helps, what a session involves, how long it takes and what it costs. Write it in plain language, the way a patient would ask about it.</p>
+
+<h2>3. Direct billing and insurance, stated clearly</h2>
+<p>For many new patients this is the deciding question. Say which insurers you direct-bill, whether patients need a referral, and what to bring to a first appointment. If rates differ between a 30, 60 and 90-minute session, show them in a simple list. Tax receipts and coverage rules vary, so link to official sources rather than giving advice yourself.</p>
+
+<h2>4. Online booking that fits the software you already use</h2>
+<p>If you already run Jane, ClinicSense, Noterro or another system, keep it. The website's job is to put a clear "Book now" button on every page and link or embed that system, so your front desk keeps working the same way. Make sure the button works well on a phone, since that's where most people book. If you'd rather have booking built into your own site, see <a href="/online-booking-website/">online booking websites</a> and <a href="/blog/how-do-i-add-online-booking-to-my-small-business-website/">how to add booking to your site</a>.</p>
+
+<h2>5. Calm, readable design</h2>
+<p>Some of your visitors are in pain or stressed. Use readable type, strong contrast, plenty of white space and no flashing banners or autoplay video. Good accessibility is good practice here; see <a href="/blog/does-my-small-business-website-need-to-be-accessible-canada/">whether your site needs to be accessible in BC</a>.</p>
+
+<h2>6. Handle personal information carefully</h2>
+<p>Health-related contact forms collect sensitive details. In BC, private businesses are generally covered by the Personal Information Protection Act (PIPA), which requires consent to collect, use or disclose personal information unless the Act permits otherwise. Practically:</p>
+<ul>
+<li>Don't ask for symptoms or medical history in an open contact form. Ask for a name, phone and preferred time, and collect clinical details inside your secure clinic software.</li>
+<li>Add a short note under the form saying how you'll use the information.</li>
+<li>Publish a privacy policy; <a href="/blog/do-i-need-a-privacy-policy-on-my-small-business-website-canada/">here's what it should say</a>.</li>
+</ul>
+<p>Your professional college may add its own rules, so check with them. I'm not a lawyer, and this isn't legal advice.</p>
+
+<h2>7. Check your college's advertising rules</h2>
+<p>Regulated professions often have advertising standards covering things like testimonials, claims about results and free offers. For example, the College of Physical Therapists of BC requires advertising to be truthful, accurate and verifiable. Rules differ between physiotherapists, chiropractors, massage therapists and others, and they change, so read your own college's current standard before you publish claims, reviews or a "free first visit". It's much easier to get this right at the start than to rewrite a site later.</p>
+
+<h2>8. Show up in local searches</h2>
+<p>"Massage near me" and "physio in Squamish" are answered by the Google map results first, so your Google Business Profile matters as much as your site. <a href="/blog/how-do-i-verify-my-google-business-profile/">Verify it</a>, pick the most specific primary category, keep hours and <a href="/blog/how-do-i-set-holiday-hours-on-google-business-profile/">holiday hours</a> current, and make sure your name, address and phone match your website exactly. The <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC</a> covers the rest. Check your college's guidance before you ask patients for reviews.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish, and I build custom, hand-coded websites for Canadian small businesses for free. If you keep it, it's $9/month for the first three months and $13/month after that (or $89/year), month-to-month, cancel any time, and you own the code. Online booking, a CRM, email at your own domain and Google Business Profile setup are available as add-ons. You can see what I put on a <a href="/free-website-for-wellness-clinics/">clinic or wellness practice site</a>, or browse the <a href="/add-ons/">add-ons</a>. No pressure either way.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.oipc.bc.ca/for-private-organizations">Office of the Information and Privacy Commissioner for BC: Private organizations (PIPA)</a></li>
+<li><a href="https://collegept.org/standard/advertising-standard">College of Physical Therapists of BC: Advertising standard</a></li>
+</ul>
+`,
+  },
+  {
     slug: "what-should-a-gym-or-yoga-studio-website-have",
     title: "What Should a Gym or Yoga Studio Website Have?",
     description:
