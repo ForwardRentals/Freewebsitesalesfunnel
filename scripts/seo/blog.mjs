@@ -2,6 +2,72 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "what-should-a-retail-shop-website-have",
+    title: "What Should a Retail Shop's Website Have? A Checklist",
+    description:
+      "What a local retail shop or boutique website needs to bring people through the door: hours, what you carry, parking, products on Google and an optional online store.",
+    date: "2026-11-30",
+    excerpt:
+      "Most people check a shop's website before they visit. Here's what a retail or boutique site needs so they find your hours, your products and your door.",
+    body: `
+<p>A retail shop's website needs to answer three things fast: are you open, what do you carry, and how do I get there? Get those right on a phone and you'll turn "shops near me" searches into foot traffic. An online store is a bonus, not a requirement. Here's the checklist I use when I build sites for local shops and boutiques.</p>
+
+<h2>1. Hours, address and parking at the top</h2>
+<p>This is the most-checked information on any shop site. Put your hours, address, phone number and a map link where nobody has to scroll, and keep them identical to your Google Business Profile. Add a line about parking or the nearest transit stop, because "is it easy to get to?" decides a lot of trips.</p>
+<p>Update holiday hours early; here's <a href="/blog/how-do-i-set-holiday-hours-on-google-business-profile/">how to set them on Google</a> so your site and your listing agree.</p>
+
+<h2>2. What you carry, by category and brand</h2>
+<p>People search for products, not shop names: "women's rain jackets", "board games", "local ceramics". Give each main category its own page with real photos, the brands you stock and a sentence on why you chose them. A page that says "we carry hiking boots from these brands, and our staff will fit them properly" does more than a vague "quality outdoor gear".</p>
+<ul>
+<li>Use your own photos, not supplier stock images that every competitor also has.</li>
+<li>Show a price range if you're comfortable with it, so people know it's in their budget.</li>
+<li>Say what you can special order.</li>
+</ul>
+
+<h2>3. Put your products on Google</h2>
+<p>You can add products to your Google Business Profile so they appear when someone finds your shop on Search or Maps. According to Google's help page, you do this from your profile under Edit profile, then Products, then Add product. Each one can have a photo, price and description.</p>
+<p>If you list items on your website, Google also lets merchants show products for free. Google's Merchant Center help says free product listings are available in Canada and can appear on the Shopping tab. There's no guarantee they'll be shown, and you'll need accurate product data, including shipping settings. If you only sell in store, look at Google's free local listings option for in-store products. It's worth reading Google's current rules before you start.</p>
+
+<h2>4. Events, sales and new arrivals</h2>
+<p>A shop is a living thing, and your site should show it. A "What's new" or "Events" section for launches, workshops, sales and seasonal stock gives people a reason to come back and gives Google fresh content to index. Keep it modest: one post a month beats a feed you abandon in February.</p>
+
+<h2>5. An online store, if it suits you</h2>
+<p>Not every shop needs to sell online, but it helps if you have products that ship well, a following outside your town, or a slow season. The options are roughly:</p>
+<ul>
+<li><strong>Click and collect:</strong> customers reserve online and pick up in store. A low-effort start.</li>
+<li><strong>A full online store:</strong> products, payments, shipping and inventory. On FreeSite Company this is the Commerce plan at $49/month, built into your own site. See <a href="/ecommerce-website-canada/">ecommerce websites in Canada</a> for how it works.</li>
+<li><strong>Keep the platform you have:</strong> if you already run Shopify or Square, I can link or connect it so you aren't starting over.</li>
+</ul>
+<p>For a cost comparison, read <a href="/blog/how-much-does-it-cost-to-sell-online-canada-shopify-vs-custom-store/">how much it costs to sell online in Canada</a>. Plan prices change, so check each provider's pricing page.</p>
+
+<h2>6. Reviews and local trust</h2>
+<p>Shoppers read Google reviews before they visit. Link to your profile from your site, and ask happy customers at the till. We've covered <a href="/blog/how-do-i-get-more-google-reviews-for-my-small-business/">how to get more Google reviews</a> in detail.</p>
+
+<h2>7. Fast, readable, phone-first</h2>
+<p>Most people looking for a shop are on their phones, often while walking or driving. Big tap targets, a click-to-call number, readable text and quick-loading images matter more than clever animation. If your site feels slow, see <a href="/blog/why-is-my-website-slow-on-phones/">why sites are slow on phones</a>.</p>
+
+<h2>A simple page list</h2>
+<ul>
+<li>Home (hours, location, what you're known for)</li>
+<li>Shop by category pages</li>
+<li>About the shop and the people</li>
+<li>Events and news</li>
+<li>Contact and directions</li>
+</ul>
+<p>For more on structure, see <a href="/blog/what-pages-does-a-small-business-website-need/">what pages a small business website needs</a>.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you'd like this built for you, I design and hand-code a custom <a href="/free-website-for-retail-shops/">website for retail shops and boutiques</a> for free. You see it first, and if you keep it, hosting is $9/month for the first three months, then $13/month, or $89/year. It's month-to-month, cancel any time, and you own the code. Online stores and other upgrades are on the <a href="/add-ons/">add-ons page</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/9934993">Google Business Profile Help: Showcase in-store products on Google Search &amp; Maps</a></li>
+<li><a href="https://support.google.com/merchants/answer/13692890">Google Merchant Center Help: Show your products for free on Google</a></li>
+<li><a href="https://support.google.com/merchants/answer/9825611">Google Merchant Center Help: Local inventory ads and free local listings overview</a></li>
+</ul>
+`,
+  },
+  {
     slug: "what-should-a-massage-physio-clinic-website-have",
     title: "What Should a Massage or Physio Clinic Website Have?",
     description:
