@@ -2,6 +2,74 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "what-should-a-photographer-or-artist-portfolio-website-have",
+    title: "What Should a Photographer's Portfolio Website Have?",
+    description:
+      "What a photographer or artist portfolio website needs: a focused gallery, fast full-quality images, image SEO for Google, clear enquiries and print sales.",
+    date: "2026-12-01",
+    excerpt:
+      "A portfolio site has to show your work at full quality and still load fast. Here's what photographers and artists need so the right clients find them and get in touch.",
+    body: `
+<p>A photographer's or artist's portfolio website needs a tight selection of your best work, images that look sharp but load quickly, a clear way to enquire or buy, and a few basics so Google can understand what the pictures are. Everything else is decoration. I'm a photographer myself, so this is the checklist I'd give a friend.</p>
+
+<h2>1. Show less, and show your best</h2>
+<p>A portfolio isn't an archive. Pick the work you want more of. If you shoot weddings and want more weddings, don't lead with product shots. Organize galleries by project, series or type of client so a visitor can find "their" kind of work in a click or two.</p>
+<ul>
+<li>10 to 20 strong images per gallery usually beats 100 average ones.</li>
+<li>Lead with the work you want to be hired for.</li>
+<li>Add a sentence or two to each series: where, for whom, what the brief was.</li>
+</ul>
+
+<h2>2. Full-quality images that still load fast</h2>
+<p>This is the tension every portfolio faces. Big, crisp images sell your work, but a slow gallery loses people on their phones. A few habits help:</p>
+<ul>
+<li>Resize to the size actually displayed instead of uploading camera originals.</li>
+<li>Use modern formats. Google Search supports BMP, GIF, JPEG, PNG, WebP, SVG and AVIF images, so you aren't stuck with huge JPEGs.</li>
+<li>Serve different sizes to different screens with the <code>&lt;picture&gt;</code> element or <code>srcset</code>, and always include a fallback <code>src</code>, as Google's guidance advises.</li>
+</ul>
+<p>If your current site feels sluggish, read <a href="/blog/why-is-my-website-slow-on-phones/">why websites are slow on phones</a>.</p>
+
+<h2>3. Help Google understand your images</h2>
+<p>Google can't see your photo the way a person does, so you tell it what the photo is. Google's image guidelines call alt text "the most important attribute" for giving an image more metadata. Write it like you'd describe the photo to someone on the phone, and don't stuff it with keywords, which Google warns can look like spam.</p>
+<ul>
+<li><strong>Alt text:</strong> "Bride and groom laughing on the Sea to Sky Gondola summit" is better than "wedding photo" and far better than a list of keywords.</li>
+<li><strong>File names:</strong> Google recommends short, descriptive names like <em>my-new-black-kitten.jpg</em> rather than <em>IMG00023.JPG</em>. Rename before you upload.</li>
+<li><strong>Nearby text:</strong> a caption or a paragraph about the shoot gives the image context.</li>
+<li><strong>Image sitemap:</strong> Google says these can help surface images it might not otherwise find.</li>
+</ul>
+<p>Alt text also helps visitors who use screen readers. See <a href="/blog/does-my-small-business-website-need-to-be-accessible-canada/">whether your business website needs to be accessible</a>.</p>
+
+<h2>4. A clear way to hire you or buy</h2>
+<p>Don't make people hunt. Every gallery page should end with a next step: an enquiry form, a booking link, or a "buy this print" button.</p>
+<ul>
+<li><strong>Enquiry form:</strong> ask for date, location and a short description of the project. It saves back-and-forth.</li>
+<li><strong>Pricing hints:</strong> a "starting at" figure or package overview filters out mismatches. If you prefer not to publish prices, say what influences them.</li>
+<li><strong>Print or commission sales:</strong> sell directly on your site, or link to the print lab you already use.</li>
+</ul>
+<p>Once enquiries come in, the follow-up matters too. Here's <a href="/blog/how-do-i-follow-up-with-website-enquiries-small-business/">how to follow up with enquiries and quotes</a>.</p>
+
+<h2>5. An About page that sounds like you</h2>
+<p>Clients hire a person, not a gallery. Include a real photo of yourself, where you're based, who you work with and what it's like to work with you. For local work, mention the towns you cover. People searching for a photographer usually want someone nearby.</p>
+
+<h2>6. A Google Business Profile, if you work with local clients</h2>
+<p>Wedding, family, headshot and commercial photographers often get found through Google Maps and local searches. A profile with your service area, a few of your best images and a handful of reviews gives you another way in. Start with <a href="/blog/how-do-i-verify-my-google-business-profile/">verifying your profile</a>, and if you work from home, see <a href="/blog/can-i-hide-my-home-address-on-google-business-profile/">how to hide your home address</a>.</p>
+
+<h2>7. Your own domain and email</h2>
+<p>A name like <em>yourname.ca</em> and an address like <em>hello@yourname.ca</em> look more professional than a free web address or a Gmail account on an invoice. You can <a href="/domains">search for a domain</a> to see what's available.</p>
+
+<h2>8. Protect your work, sensibly</h2>
+<p>Many photographers add a copyright line in the footer and keep web images at a moderate resolution so they can't easily be printed large. Heavy watermarks can spoil the look, so decide what level of protection suits your work. Be clear about licensing on your site if you license images.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build custom, hand-coded <a href="/free-website-for-photographers/">portfolio websites for photographers and artists</a> for free. You see it first, and if you keep it, hosting is $9/month for the first three months, then $13/month, or $89/year, month-to-month, cancel any time, and you own the code. Online print shops, booking and other upgrades are on the <a href="/add-ons/">add-ons page</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/appearance/google-images">Google Search Central: Image SEO best practices</a></li>
+</ul>
+`,
+  },
+  {
     slug: "what-should-a-retail-shop-website-have",
     title: "What Should a Retail Shop's Website Have? A Checklist",
     description:
