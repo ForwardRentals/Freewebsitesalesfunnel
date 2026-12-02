@@ -2,6 +2,80 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "what-should-a-contractor-website-have",
+    title: "What Should a Contractor's Website Have? A Builder's Checklist",
+    description:
+      "What a contractor, builder or renovator website needs to win quotes: project galleries, a smart quote form, licence details, service areas, reviews and speed.",
+    date: "2026-12-02",
+    excerpt:
+      "Homeowners check out a contractor online before they call. Here's what a builder or renovator's website needs to earn the quote request, and what to skip.",
+    body: `
+<p>A good contractor's website shows finished projects that look like the job the visitor wants done, proves you're properly licensed and insured, and makes it easy to ask for a quote. Homeowners are choosing someone to spend months in their house, so trust does most of the selling. Here's the checklist I work from when I build a site for a builder or renovator.</p>
+
+<h2>1. A project gallery organized by job type</h2>
+<p>Someone planning a kitchen reno wants to see kitchens, not decks. Group your photos by type of work (kitchens, bathrooms, additions, decks, new builds) and show a handful of your best jobs in each group, rather than every photo you've ever taken.</p>
+<ul>
+<li>Before-and-after pairs are the strongest proof you can show.</li>
+<li>Add two or three lines per project: the town, the scope, how long it took.</li>
+<li>Ask the homeowner's permission before you post photos of their home.</li>
+<li>Name your image files descriptively and write real alt text so Google understands the photos.</li>
+</ul>
+
+<h2>2. A quote form that saves you a site visit</h2>
+<p>A bare "Contact us" box leads to a lot of back-and-forth. A good quote request form asks the questions you'd ask on the phone:</p>
+<ul>
+<li>Type of project and which town it's in</li>
+<li>Rough timeline, and whether plans or permits already exist</li>
+<li>A budget range, if you're comfortable asking for one</li>
+<li>Photo uploads of the space</li>
+</ul>
+<p>Keep it short enough that people finish it. Then make sure the enquiry reaches you immediately and that you reply quickly. How you handle the next step matters as much as the form, and I've written about <a href="/blog/how-do-i-follow-up-with-website-enquiries-small-business/">following up with website enquiries and quotes</a>.</p>
+
+<h2>3. Licences, insurance and warranty, where people can find them</h2>
+<p>Nervous homeowners look for credentials before they look at anything else. Give them a clear section (not buried in the footer) covering:</p>
+<ul>
+<li>Your business licence and trade qualifications</li>
+<li>That you carry liability insurance and are registered with WorkSafeBC, if that applies to you</li>
+<li>Your workmanship warranty terms, in plain language</li>
+<li>Trade association memberships</li>
+</ul>
+<p>In BC, general contractors building new homes generally need a residential builder licence from BC Housing, and BC Housing runs a public registry where homeowners can look a builder up by licence number, company name or contact name. If that applies to you, show your licence number so people can check it. What you need depends on the type of work you do, so confirm the rules with BC Housing and your regulator rather than relying on a blog post, including mine.</p>
+
+<h2>4. Your service area, spelled out</h2>
+<p>List the towns you work in, in real sentences, not a keyword dump. A Squamish builder who also takes projects in Whistler and Pemberton should say exactly that. If you work from home or a yard rather than a storefront, set up your Google Business Profile as a service-area business so you aren't forced to publish your address. I go through that in my <a href="/blog/what-should-a-plumber-website-have/">trades checklist for plumbers</a>, and most of it applies to builders too, and the wider setup is in the <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC</a>.</p>
+
+<h2>5. A page for each main service</h2>
+<p>People search for "bathroom renovation Squamish" or "deck builder Kelowna", not "general contracting". Give each major service its own page with what's included, how the process works, rough timelines and what affects the price. You don't have to publish fixed prices, but explaining what drives the cost builds trust and filters out poor-fit enquiries.</p>
+
+<h2>6. Reviews and references</h2>
+<p>Show a few genuine reviews with the customer's permission and link to your Google profile for the rest. Never invent or buy reviews. Ask for one at the end of each project, when the homeowner is happiest. If you'd like a routine for this, see <a href="/blog/how-do-i-get-more-google-reviews-for-my-small-business/">how to get more Google reviews</a>.</p>
+
+<h2>7. A tap-to-call number on every page</h2>
+<p>Plenty of your visitors will be on their phones, and some will be standing in the room they want renovated. Put your number in the header as a tap-to-call link, and state your hours and how quickly you usually reply.</p>
+
+<h2>8. A fast site on a phone</h2>
+<p>Project galleries are image-heavy, which is where many sites slow down. Resize photos to the size they're actually shown, use modern image formats and load images lower on the page only when someone scrolls to them.</p>
+
+<h2>What you can skip</h2>
+<ul>
+<li>Stock photos of generic crews. Your real work is better.</li>
+<li>Sliders, autoplay video and pop-ups.</li>
+<li>A blog you won't keep up with.</li>
+<li>A long company history. A short, honest "about" with a photo of you is plenty.</li>
+</ul>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish. I build contractors and builders a custom, hand-coded website for free, with a project gallery, a quote form and your licence details laid out clearly. You see it finished before paying anything, and it's $9/month (then $13/month after three months, or $89/year), month-to-month, cancel any time, only if you keep it. You own the code. There's more on what I build for <a href="/free-website-for-contractors/">contractors and builders</a>, and if you want quotes and follow-ups tracked in one place, a <a href="/website-with-crm/">built-in CRM</a> is available as an add-on.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.bchousing.org/licensing-consumer-services/builder-licensing/become-licensed-residential-builder" rel="noopener" target="_blank">BC Housing: Become a licensed residential builder</a></li>
+<li><a href="https://newhomesregistry.bchousing.org/LicenceRegistry/LicenceSearch/" rel="noopener" target="_blank">BC Housing: Registry of licensed residential builders</a></li>
+<li><a href="https://support.google.com/business/answer/9157481" rel="noopener" target="_blank">Google Business Profile Help: Service-area businesses</a></li>
+</ul>
+`,
+  },
+  {
     slug: "what-should-a-photographer-or-artist-portfolio-website-have",
     title: "What Should a Photographer's Portfolio Website Have?",
     description:
