@@ -2,6 +2,61 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "why-isnt-my-business-showing-up-on-google",
+    title: "Why Isn't My Business Showing Up on Google?",
+    description:
+      "Your business isn't showing on Google? Here's how to check if your site is indexed, the common reasons it isn't, and what to fix in your Business Profile.",
+    date: "2026-12-03",
+    excerpt:
+      "New site, no traffic? Here's how to tell whether Google has found you at all, and the usual reasons a small business doesn't show up.",
+    body: `
+<p>If your business isn't showing up on Google, it's usually one of three things: Google hasn't found or indexed your website yet, something on the site is telling Google to stay away, or your Google Business Profile isn't set up well enough to appear on the map. The first step is working out which one you're dealing with, because the fixes are different.</p>
+
+<h2>Step 1: Check whether Google has your website at all</h2>
+<p>Go to Google and search for <code>site:yourdomain.ca</code>, using your own domain. If pages from your site come up, Google has it in its index. If nothing appears, it hasn't been indexed yet. Google notes that this search doesn't always list every indexed page, so treat a few results as a yes, and nothing at all as a prompt to dig further.</p>
+<p>For a proper answer, add your site to Google's free Search Console. Its URL Inspection tool shows you whether a specific page is in Google and, if not, why.</p>
+
+<h2>Step 2: Be patient with a brand-new site</h2>
+<p>Google says it can take a few weeks to notice a new site or changes to an existing one, and that there's no guarantee any particular site will be added to its index. If your site went live last week, give it time before you panic. Search Console lets you ask Google to look at your most important pages, which can help it along.</p>
+
+<h2>Step 3: Rule out the things that block Google</h2>
+<ul>
+<li><strong>A "noindex" setting.</strong> This tells Google to leave a page out of search results. Some website builders and WordPress have a "discourage search engines" option that's handy while a site is under construction and easy to forget to switch off at launch.</li>
+<li><strong>Nobody links to you.</strong> Google mainly finds pages by following links from pages it already knows. A site with no links pointing at it can be slow to be discovered. Linking to it from your Google Business Profile, social profiles, your chamber of commerce listing and suppliers' sites all help.</li>
+<li><strong>Text locked inside images.</strong> If your services are only in a graphic or a PDF, Google has little to read. Put the words on the page as real text.</li>
+<li><strong>A login wall or an old holding page.</strong> If visitors, and Google, hit a password page, they can't see your content.</li>
+</ul>
+<p>A sitemap is optional, but many platforms generate one automatically, and submitting it in Search Console is a tidy way to point Google at your pages.</p>
+
+<h2>Step 4: Check your Google Business Profile, not just your website</h2>
+<p>Searches like "electrician near me" mostly show the map and Business Profiles first. If you don't appear there, your website might not be the problem at all. Google says local results are based mainly on relevance, distance and prominence:</p>
+<ul>
+<li><strong>Relevance:</strong> how well your profile matches the search. Complete, detailed information, and the right categories, help.</li>
+<li><strong>Distance:</strong> how far you are from the person searching. You can't change this, but you can make sure your address or service area is accurate.</li>
+<li><strong>Prominence:</strong> how well known you are. Reviews, ratings and links from other sites count here.</li>
+</ul>
+<p>Google is also explicit that you can't pay for a better local ranking. Anyone who promises to buy you the top spot on the map isn't describing how it works.</p>
+<p>Make sure you've <a href="/blog/how-do-i-verify-my-google-business-profile/">verified your profile</a>, filled in every field, and started <a href="/blog/how-do-i-get-more-google-reviews-for-my-small-business/">collecting reviews</a>. Our <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist</a> walks through the rest.</p>
+
+<h2>Step 5: Search for your business name, then for what you do</h2>
+<p>Searching your exact business name and town is a good test of whether Google knows you exist. Showing up for "plumber in Squamish" is a much harder contest and takes longer, because you're competing with every other business that does the same thing. Don't judge your progress on the second search before you've passed the first.</p>
+
+<h2>What about "ranking number one"?</h2>
+<p>Google says changes can show up within hours or take months, and to wait a few weeks before judging whether a change helped. Nobody can guarantee a ranking. What you can do is make the site easy to find and read, keep your profile accurate, and earn real reviews.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build every site with the technical groundwork in place: real text on every page, a sitemap, local business schema and fast loading, and I'll help line it up with your Google Business Profile. The build is free, and it's $9/month if you keep it (then $13/month after three months, or $89/year), month-to-month, cancel any time. If you need a domain first, you can <a href="/domains">search for one here</a>, or see the <a href="/plans">plans</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/fundamentals/get-on-google" rel="noopener" target="_blank">Google Search Central: Get your website on Google</a></li>
+<li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener" target="_blank">Google Search Central: SEO Starter Guide</a></li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener" target="_blank">Google Search Central: Block Search indexing with noindex</a></li>
+<li><a href="https://support.google.com/business/answer/7091" rel="noopener" target="_blank">Google Business Profile Help: Improve your local ranking</a></li>
+</ul>
+`,
+  },
+  {
     slug: "what-should-a-contractor-website-have",
     title: "What Should a Contractor's Website Have? A Builder's Checklist",
     description:
