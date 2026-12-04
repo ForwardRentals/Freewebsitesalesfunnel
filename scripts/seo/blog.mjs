@@ -2,6 +2,81 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-write-a-google-business-profile-description",
+    title: "How Do I Write a Google Business Profile Description?",
+    description:
+      "What to put in your Google Business Profile description, the 750-character limit, what Google doesn't allow, and a fill-in-the-blanks template to copy.",
+    date: "2026-12-04",
+    excerpt:
+      "Your Google Business Profile description has a 750-character limit and a few firm rules. Here's what to include, what to leave out, and a template to copy.",
+    body: `
+<p>Write your Google Business Profile description in plain, specific language: what you do, who you do it for, where, and what makes you different, in 750 characters or fewer. Leave out links, prices and special offers, because Google says those don't belong in this field. Here's how I approach it for the small businesses I work with.</p>
+
+<h2>What Google says about the description</h2>
+<p>According to Google's Business Profile help page, the description shows in the "From the business" section of your profile. Google asks you to cover:</p>
+<ul>
+<li>what you offer</li>
+<li>what makes your business special</li>
+<li>how long you've been in business</li>
+<li>anything else that's helpful for customers to know</li>
+</ul>
+<p>Google also says not to exceed 750 characters, not to include URLs or HTML code, and to keep the description about your business rather than promotions, prices or sales. Rules can change, so check <a href="https://support.google.com/business/answer/3039617">Google's own help page</a> if the editor ever behaves differently from what I describe here.</p>
+
+<h2>What to put in it</h2>
+<p>Think of it as the answer to "why should I pick you?" for someone who has never heard of you. Good descriptions are concrete:</p>
+<ul>
+<li><strong>What you do, in the words customers use.</strong> "Furnace repair and installation" beats "comprehensive heating solutions".</li>
+<li><strong>Where you work.</strong> Name your town and the areas you serve, such as Squamish, Whistler and Pemberton. This is natural, honest information for customers, not keyword stuffing.</li>
+<li><strong>How long you've been going</strong> and anything true that builds trust: licences, certifications, family-run, locally owned.</li>
+<li><strong>What a customer can expect.</strong> Free quotes, same-week appointments, kid-friendly, wheelchair accessible. Only include what's always true.</li>
+</ul>
+
+<h2>What to leave out</h2>
+<ul>
+<li><strong>Links and web addresses.</strong> Your website has its own field on the profile.</li>
+<li><strong>Prices, discounts and sales.</strong> "20% off this month" is the kind of thing Google says to avoid. Use Google Posts or your website for offers instead.</li>
+<li><strong>Phone numbers and hours.</strong> They have their own fields, and putting them in the description means one more place to keep up to date.</li>
+<li><strong>Capital letters, emoji and gimmicky characters.</strong> Google lists typos and gimmicky characters as low-quality content.</li>
+<li><strong>Claims you can't back up.</strong> "Best in BC" invites trouble. "Serving the Sea to Sky corridor since 2012" doesn't.</li>
+</ul>
+
+<h2>Put the important part first</h2>
+<p>Google doesn't publish how much of your description is visible before a visitor has to tap to read more, and it can differ by device. So I write as if only the first sentence or two will be seen. Lead with what you do and where. Save the details for later in the paragraph.</p>
+
+<h2>A template you can copy</h2>
+<p>Fill in the blanks, then trim it until it sounds like you:</p>
+<ul>
+<li><em>[Business name] is a [type of business] in [town], serving [nearby areas].</em></li>
+<li><em>We offer [service 1], [service 2] and [service 3] for [type of customer].</em></li>
+<li><em>[One real differentiator: years in business, licence, owner-operated, specialty].</em></li>
+<li><em>[One line on what customers can expect: free quotes, appointments, walk-ins welcome].</em></li>
+</ul>
+<p>A made-up example for a fictional business: "Alder Street Plumbing is a locally owned plumbing company in Squamish, serving Whistler and Pemberton. We handle leaks, hot water tanks, drain clearing and bathroom renovations for homeowners and strata properties. Owner-operated and fully licensed, we give clear, written quotes before any work starts and answer emergency calls day or night." That's under 450 characters and doesn't mention a price, link or promotion.</p>
+
+<h2>Keep it consistent with your website</h2>
+<p>Your description, your categories, your services list and your website should all tell the same story. If your profile says you do kitchen renovations and your website never mentions them, customers are confused and so is Google. When I build a site, I use the same plain wording in the profile and on the page, so they match. If you haven't confirmed your listing yet, start with <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your Google Business Profile</a>, then work through the <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC small businesses</a>.</p>
+
+<h2>A quick check before you save</h2>
+<ul>
+<li>Would a stranger know what you do after the first sentence?</li>
+<li>Is every claim true today, and will it still be true next year?</li>
+<li>Have you read it aloud? If it sounds like an ad, rewrite it like you'd explain your work to a new neighbour.</li>
+</ul>
+
+<h2>Update it when things change</h2>
+<p>You can edit the description any time from your profile. Revisit it when you add a service, move, change your service area or hit a milestone. A description that still talks about last year's plans quietly costs you trust.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish, and I build custom, hand-coded websites for Canadian small businesses for free. If you keep it, it's $9/month for the first three months and $13/month after that (or $89/year), month-to-month, cancel any time, and you own the code. Google Business Profile setup is one of the <a href="/add-ons/">add-ons</a> if you'd rather have someone do it with you. No pressure; the template above is enough to get started on your own.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/3039617">Google Business Profile Help: Edit your business information</a></li>
+<li><a href="https://support.google.com/business/answer/3038177">Google Business Profile Help: Representing your business on Google</a></li>
+</ul>
+`,
+  },
+  {
     slug: "why-isnt-my-business-showing-up-on-google",
     title: "Why Isn't My Business Showing Up on Google?",
     description:
