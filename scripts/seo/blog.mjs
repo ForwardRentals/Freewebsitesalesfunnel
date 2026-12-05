@@ -2,6 +2,73 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-transfer-my-domain-name-to-a-new-provider-canada",
+    title: "How Do I Transfer My Domain Name to a New Provider?",
+    description:
+      "How to move a .ca or .com domain to a new registrar: unlock it, get the authorization code, start the transfer, and avoid taking your website or email offline.",
+    date: "2026-12-05",
+    excerpt:
+      "Moving a domain name is a short checklist: unlock it, get the authorization code, start the transfer at the new registrar. Here's the order that keeps your site and email running.",
+    body: `
+<p>To transfer a domain name, unlock it at your current registrar, ask for the authorization code (sometimes called an EPP code), then give that code to your new registrar and start the transfer there. Do it in that order and keep your DNS settings and email in mind, and your website and email shouldn't go down at all. Here's how I walk people through it.</p>
+
+<h2>First, a quick distinction</h2>
+<p>Three different things get called "moving a domain", and mixing them up causes most of the confusion:</p>
+<ul>
+<li><strong>Changing registrars</strong> means moving where the domain is registered and renewed. That's a <em>transfer</em>, and it's what this post covers.</li>
+<li><strong>Changing the owner</strong> (the registrant) means the name belongs to a different person or company. That's a separate update through your registrar.</li>
+<li><strong>Changing hosting or your website</strong> means pointing the domain somewhere new. You don't need to transfer the domain for that; you just change its DNS settings.</li>
+</ul>
+<p>Plenty of business owners don't need to transfer anything. If the only goal is a new website, you can often keep the domain where it is and point it at the new site.</p>
+
+<h2>Before you start: check these five things</h2>
+<ul>
+<li><strong>Who is the registered owner?</strong> If a past web designer registered the domain in their own name, ask them to change it to yours first. Owning your domain is the single most important thing to confirm.</li>
+<li><strong>Is the contact email current?</strong> Authorization codes and confirmation messages go to the email on file. If it's an old address you can't open, update it first.</li>
+<li><strong>Is it paid up and not brand new?</strong> ICANN's transfer policy lets a registrar deny a transfer requested within 60 days of a domain's creation, and it requires a 60-day lock after a change of registrant (a registrar may let you opt out of that one). For .ca, CIRA's support pages describe a similar lock on new registrations and on transfers between registrars. Rules can change, so check with your registrar or CIRA if you're inside that window.</li>
+<li><strong>Where is your email hosted?</strong> Email at your domain depends on its DNS records. Write down your current records (especially MX records) before anything moves.</li>
+<li><strong>Is your renewal date far off?</strong> A transfer of a .com normally adds a year to the registration, but it's wise not to leave it to the last day.</li>
+</ul>
+
+<h2>Step by step</h2>
+<h3>1. Unlock the domain</h3>
+<p>In your current registrar's account, find the domain and turn off the transfer lock (it may be called registrar lock, domain lock or transfer protection).</p>
+
+<h3>2. Get the authorization code</h3>
+<p>Ask for the authorization code. ICANN's policy requires registrars to give the domain owner a unique code. For a .ca domain, CIRA says the request should come from the administrative email address in your domain profile, and that the current registrar must provide the code within five calendar days. If it doesn't arrive, CIRA can help.</p>
+
+<h3>3. Copy your DNS records</h3>
+<p>Screenshot or export every record: A records (where your website lives), MX records (email), and any TXT records used for email verification. If your new registrar will host your DNS, recreate them there before you transfer.</p>
+
+<h3>4. Start the transfer at the new registrar</h3>
+<p>Enter the domain and the code. For a .ca domain, the new registrar must be CIRA-accredited, so check that before you pay anything. Approve any confirmation email that arrives.</p>
+
+<h3>5. Wait for it to complete, then test</h3>
+<p>Under ICANN's rules, a .com transfer completes unless the current registrar rejects it within five calendar days, so you can speed things up by approving it at the current registrar when asked. Once it's done, visit your website, send yourself a test email, and turn auto-renew on.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Transferring and changing DNS at the same moment.</strong> Change one thing at a time so you know which caused a problem.</li>
+<li><strong>Forgetting email.</strong> Email stops if the MX records aren't recreated.</li>
+<li><strong>Letting the domain expire mid-transfer.</strong> Renew first if it's close.</li>
+<li><strong>Trying to transfer a domain you don't own.</strong> Only the registered owner can authorize it.</li>
+</ul>
+
+<h2>What if the old provider won't cooperate?</h2>
+<p>For .ca, CIRA's registration rules say a registrar may not transfer or change a domain's registrant because of unpaid fees, and they set the five-day window for providing the code. If you're stuck, contact the registrar in writing, then CIRA. For other domains, ICANN has a complaints process for registrar problems.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I register domains for clients at $18/year, and you can check whether a name is free with the <a href="/domains">domain search</a>. If you already have one, I'm happy to point it at your new site without transferring it, or to help you move it if that makes sense. Either way, the domain stays yours. My websites are free to build; you pay $9/month for the first three months and then $13/month (or $89/year), month-to-month, cancel any time. See the <a href="/plans">plans</a>, <a href="/add-ons/">add-ons</a> such as email at your domain, or read <a href="/blog/should-i-get-a-dot-ca-or-dot-com-domain-for-my-canadian-business/">.ca vs .com</a> and <a href="/blog/how-do-i-get-a-business-email-with-my-own-domain/">how to get business email with your own domain</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.icann.org/resources/pages/transfer-policy-2016-06-01-en" rel="noopener" target="_blank">ICANN: Transfer Policy</a></li>
+<li><a href="https://www.cira.ca/en/how-to-transfer-domains/" rel="noopener" target="_blank">CIRA: How to transfer domains</a></li>
+<li><a href="https://www.cira.ca/en/resources/documents/domains/general-registration-rules/" rel="noopener" target="_blank">CIRA: General Registration Rules</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-write-a-google-business-profile-description",
     title: "How Do I Write a Google Business Profile Description?",
     description:
