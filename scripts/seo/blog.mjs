@@ -2,6 +2,69 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-handle-google-business-profile-for-a-seasonal-business",
+    title: "Seasonal Business: What Do I Do on Google in the Off-Season?",
+    description:
+      "Running a seasonal business in BC? Here's how to show off-season closures on Google Business Profile and your website without losing customers or your listing.",
+    date: "2026-12-06",
+    excerpt:
+      "If your business shuts for the off-season, mark it \"Temporarily closed\" on Google, not \"Permanently closed\", and say the same thing on your website. Here's how to handle both.",
+    body: `
+<p>If your business closes for the off-season, mark your Google Business Profile as "Temporarily closed" rather than "Permanently closed", and put the same message, with your reopening date, on your website. Google's own help pages say to use "Temporarily closed" for a closure over 7 days, which includes an off-season. Here's how I'd set it up for a Sea-to-Sky business that runs on summer or winter.</p>
+
+<h2>Are seasonal businesses allowed on Google at all?</h2>
+<p>Yes. Google's Business Profile guidelines specifically cover seasonal operations. You can use your seasonal hours as your regular hours, and you can say in your business description that you're only open for a specific period of the year. A whitewater rafting company, a ski-rental shop, a farm stand or a patio restaurant can all have a profile.</p>
+
+<h2>Short closure or off-season: which setting?</h2>
+<p>Google splits it like this:</p>
+<ul>
+<li><strong>Closed 7 days or less:</strong> use Special hours. That's the right tool for a long weekend, a staff trip or a holiday. I cover it in <a href="/blog/how-do-i-set-holiday-hours-on-google-business-profile/">how to set holiday hours on Google Business Profile</a>.</li>
+<li><strong>Closed more than 7 days, or closed for the off-season:</strong> mark the profile "Temporarily closed".</li>
+<li><strong>Gone for good:</strong> only then use "Permanently closed".</li>
+</ul>
+<p>The reason to avoid "Permanently closed" is simple: people searching your name will assume you've shut down. "Temporarily closed" tells them you're coming back.</p>
+
+<h2>What "Temporarily closed" does to your visibility</h2>
+<p>Google says that for broad searches, temporarily closed businesses can rank after open ones, and that the effect depends on things like your business category and the type of search. In plain terms: expect to show up less often for general searches like "bike rental near me" while you're closed, which is fair, since you can't serve anyone. People who search your business name will still find you.</p>
+<p>Older advice told seasonal businesses to delete their hours and stay "open" in the off-season. Google's current guidance is the temporary closure option, so I'd skip the old trick.</p>
+
+<h2>When you reopen</h2>
+<p>Google says to set your regular business hours again when you reopen. Put a reminder in your calendar for a week before your opening date, because a profile that still says closed on opening weekend costs you real customers. Then check how it looks to the public by searching your business name on your phone.</p>
+
+<h2>Keep your website saying the same thing</h2>
+<p>Your Google profile and your website should agree. Nothing frustrates a visitor more than a site that says "Book now" while Google says you're closed. A few things I'd do on the site:</p>
+<ul>
+<li><strong>Add a clear banner</strong> at the top of the home page: "Closed for the season, reopening May 15."</li>
+<li><strong>Keep the site live.</strong> Don't take it down. Your name still gets searched, and people want to see photos, prices and policies before they plan their trip.</li>
+<li><strong>Offer a way to stay in touch.</strong> An email sign-up or a "notify me when you open" form turns off-season browsers into opening-day bookings. If you email them, remember consent matters: see <a href="/blog/can-i-email-customers-without-permission-canada-casl/">can I email customers without permission in Canada?</a></li>
+<li><strong>Take bookings early.</strong> If you're a guide or operator, <a href="/blog/how-do-i-add-online-booking-to-my-small-business-website/">online booking</a> lets people reserve next season before you're even open. Gift certificates can work the same way for retail and services.</li>
+<li><strong>Update your hours in the same sitting.</strong> Change Google and your site together so nothing drifts out of sync.</li>
+</ul>
+
+<h2>A two-season business is a different case</h2>
+<p>Many Whistler and Squamish businesses run twice a year, with ski in winter and bikes, rafting or hiking in summer. If you stay open all year, you don't need any closure at all. Just update your hours, photos and description for each season, and use the posts and photos on your profile to show what's current. A winter photo on a July listing is a small thing that makes you look out of date.</p>
+
+<h2>A quick off-season checklist</h2>
+<ul>
+<li>Mark the profile "Temporarily closed" (over 7 days) or set Special hours (7 days or less).</li>
+<li>Mention your season dates in your business description.</li>
+<li>Add a closure banner and reopening date to your website.</li>
+<li>Collect emails or advance bookings for opening day.</li>
+<li>Set a reminder to reopen the profile and restore regular hours.</li>
+<li>Use the quiet weeks to refresh photos, prices and your <a href="/blog/how-do-i-get-more-google-reviews-for-my-small-business/">review requests</a>.</li>
+</ul>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish, and I know how much the calendar shapes a Sea-to-Sky business. I build custom websites for free for Canadian small businesses, including <a href="/free-website-for-tour-operators/">tour operators</a>. You pay $9/month for the first three months, then $13/month (or $89/year), month-to-month, cancel any time, and only if you keep the site. Seasonal banners, hours and booking are easy to keep current, and I can set up your <a href="/add-ons/">Google Business Profile</a> too. If that sounds useful, have a look at the <a href="/plans">plans</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/15300196" rel="noopener" target="_blank">Google Business Profile Help: Mark your business as closed</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-transfer-my-domain-name-to-a-new-provider-canada",
     title: "How Do I Transfer My Domain Name to a New Provider?",
     description:
