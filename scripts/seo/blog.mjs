@@ -2,6 +2,71 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-much-does-squarespace-cost-for-a-small-business-canada",
+    title: "How Much Does Squarespace Really Cost a Small Business?",
+    description:
+      "What Squarespace plans cost, what's extra (domains, store fees, taxes) and how it compares with a free custom build. Approximate prices, checked December 2026.",
+    date: "2026-12-07",
+    excerpt:
+      "Squarespace plans start at roughly $19 a month on annual billing, but the real cost depends on your plan, your domain and whether you sell online. Here's the breakdown.",
+    body: `
+<p>Squarespace plans currently run from about $19 to $99 a month when billed yearly, or about $25 to $139 a month when billed monthly. That's before taxes, your domain after the first year, and any store or payment fees. Prices change and vary by plan, so treat everything below as approximate and check the checkout page for your own total.</p>
+
+<h2>What the plans cost</h2>
+<p>When I checked <a href="https://www.squarespace.com/pricing" rel="noopener" target="_blank">Squarespace's pricing page</a> in December 2026, it listed four plans. The page shows two prices per plan; the lower one is the annual-billing rate. The page doesn't name a currency or give Canada-specific totals, so confirm the currency and taxes at checkout.</p>
+<ul>
+<li><strong>Basic:</strong> about $19/month billed yearly, about $25/month billed monthly</li>
+<li><strong>Core:</strong> about $29/month yearly, about $39/month monthly</li>
+<li><strong>Plus:</strong> about $49/month yearly, about $65/month monthly</li>
+<li><strong>Advanced:</strong> about $99/month yearly, about $139/month monthly</li>
+</ul>
+<p>Plan names have changed over the years (you may see older articles call them Personal, Business and Commerce), so make sure any comparison you read is recent.</p>
+
+<h2>What's usually extra</h2>
+<h3>Your domain</h3>
+<p>According to Squarespace, annual plans include one year of free domain registration on eligible domains. After that it renews at the standard rate plus applicable taxes. If you'd rather keep your domain separate from your website, which makes it easier to move later, you can register one on its own. I do that for clients at $18 a year, and you can <a href="/domains">search for a domain here</a>.</p>
+
+<h3>Selling online</h3>
+<p>The pricing page lists online store fees of about 2% on Basic and 0% on the higher plans, plus standard card-processing rates (around 2.9% + $0.30 on the lower plans, lower on the higher ones). Selling digital content or memberships carries separate percentage fees on the lower tiers. If you're planning a shop, add your processor's fees to the plan price when you compare.</p>
+
+<h3>Taxes</h3>
+<p>GST/HST and other taxes may be added to a subscription depending on where you're billed. I'm not able to give tax advice, so check the official guidance on the <a href="https://www.canada.ca/en/revenue-agency.html" rel="noopener" target="_blank">Canada Revenue Agency site</a> or ask your accountant how to treat business software costs.</p>
+
+<h2>What you still have to do yourself</h2>
+<p>A subscription gives you the tools, not the finished site. With any do-it-yourself builder, you or someone you hire still has to:</p>
+<ul>
+<li>write the pages and pick the photos</li>
+<li>set up the layout so it works well on phones</li>
+<li>add page titles, descriptions and local details so Google understands where you are</li>
+<li>connect your <a href="/blog/how-do-i-get-a-business-email-with-my-own-domain/">business email</a> and your Google Business Profile</li>
+</ul>
+<p>That's not a knock on Squarespace; plenty of people enjoy building their own site and do it well. But the time you spend is a real cost, especially if you're running a business at the same time.</p>
+
+<h2>A rough five-year comparison</h2>
+<p>Take the lowest Squarespace plan at roughly $19 a month billed yearly. That's about $228 a year, or about $1,140 over five years, before taxes and domain renewals, and before any time you spend building the site.</p>
+<p>With FreeSite Company, I build a custom, hand-coded site for free. You pay $9 a month for the first 3 months, then $13 a month (or $89 a year), and it's month-to-month, so you can cancel any time. At $89 a year, five years comes to $445. The difference is that these are different kinds of products: a builder subscription gives you a toolkit, while I design and code the site for you, and you own the code. If you want an online store, my <a href="/add-ons/">Commerce plan is $49 a month</a>, which is worth comparing against Squarespace's store plans for your own situation.</p>
+
+<h2>So which should you pick?</h2>
+<p>Squarespace can be a good fit if you like designing visually, want to edit everything yourself and don't mind a monthly subscription for a tool. A done-for-you site makes more sense if you'd rather spend your time running the business and want someone to handle the technical side, including local SEO basics.</p>
+<ul>
+<li>Do you want to build it yourself, or have it built for you?</li>
+<li>Will you sell online? If so, add up store and payment fees.</li>
+<li>Do you want to own the code and be able to move your site later?</li>
+<li>What will you pay in year two and beyond, not just the first month?</li>
+</ul>
+<p>For a broader look, see my posts on <a href="/blog/wix-vs-squarespace-vs-custom-website/">Wix vs Squarespace vs a custom website</a> and <a href="/blog/how-much-does-a-small-business-website-cost-canada/">what a small business website costs in Canada</a>.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you're weighing up Squarespace and want to see what a custom site would look like for your business, I'm happy to show you. There's no cost to have it built and no obligation to keep it. You can see the details on the <a href="/squarespace-alternative-canada/">Squarespace alternative page</a> or the <a href="/plans">plans page</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.squarespace.com/pricing" rel="noopener" target="_blank">Squarespace pricing page</a> (checked December 2026; prices approximate and subject to change)</li>
+<li><a href="https://www.canada.ca/en/revenue-agency.html" rel="noopener" target="_blank">Canada Revenue Agency</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-handle-google-business-profile-for-a-seasonal-business",
     title: "Seasonal Business: What Do I Do on Google in the Off-Season?",
     description:
