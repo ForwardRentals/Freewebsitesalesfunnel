@@ -2,6 +2,68 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-much-does-wix-cost-for-a-small-business-canada",
+    title: "How Much Does Wix Cost for a Small Business in Canada?",
+    description:
+      "Wix paid plans run about $17 to $159 a month on yearly billing. Here's what's included, what costs extra, and how it compares with a free custom build.",
+    date: "2026-12-08",
+    excerpt:
+      "Wix's paid plans start at about $17 a month on yearly billing, but the right plan depends on whether you sell online. Here's what to expect and what else to budget for.",
+    body: `
+<p>Wix's paid plans currently run from about $17 to $159 a month when you pay for a year upfront, before taxes. Most small businesses without an online store land on the Light plan, and businesses that take payments on their site need Core ($29) or higher. Prices change and vary by plan and region, so treat everything below as approximate and check the checkout page for your own total.</p>
+
+<h2>What the Wix plans cost</h2>
+<p>When I checked <a href="https://www.wix.com/blog/wix-premium-plans" rel="noopener" target="_blank">Wix's own guide to its Premium plans</a> in December 2026, it listed these prices per month, for a yearly subscription paid in full at purchase and before tax:</p>
+<ul>
+<li><strong>Light:</strong> about $17/month. Wix describes it as best for portfolios, blogs and informational sites.</li>
+<li><strong>Core:</strong> about $29/month. For small businesses and new online stores.</li>
+<li><strong>Business:</strong> about $39/month. For growing ecommerce brands.</li>
+<li><strong>Business Elite:</strong> about $159/month. For high-volume businesses.</li>
+</ul>
+<p>Wix's page doesn't say which currency those figures are in, so I can't tell you they're Canadian dollars. Wix says other subscription periods are available and that the final price, including any taxes, appears on the purchase page before you pay. Older articles use previous plan names like Business Basic, so make sure any comparison you read is recent.</p>
+
+<h2>What's included</h2>
+<p>According to Wix, every Premium plan includes hosting, security infrastructure and customer support. A paid plan also lets you connect your own domain and removes Wix ads from your site, which the free plan doesn't. Wix also says paid plans include a free domain for the first year, and that the voucher only works for a new domain registered through Wix.</p>
+<p>Wix's guide notes that you can design an online store on the free plan, but you need to upgrade to a paid plan to accept online payments.</p>
+
+<h2>What you still budget for</h2>
+<h3>Domain renewal</h3>
+<p>The free domain covers the first year only. After that it renews at the registrar's regular rate. If you'd rather keep your domain separate from your website so it's easy to move later, I register domains for $18 a year, and you can <a href="/domains">search for one here</a>.</p>
+
+<h3>Taxes</h3>
+<p>Prices exclude applicable taxes. I can't give tax advice, so check the <a href="https://www.canada.ca/en/revenue-agency.html" rel="noopener" target="_blank">Canada Revenue Agency site</a> or ask your accountant how to treat software subscriptions.</p>
+
+<h3>Payment processing</h3>
+<p>If you sell online, card payments usually carry processing fees on top of the plan price. Those depend on your payment provider and your plan, so add them to your estimate when you compare options.</p>
+
+<h3>Your time</h3>
+<p>A plan gives you the tools, not a finished website. Someone still has to write the pages, choose photos, check the site works well on phones, and add the local details Google uses to understand where you operate. If you're running a business, that time is a real cost. It's worth reading my notes on <a href="/blog/what-pages-does-a-small-business-website-need/">which pages a small business website needs</a> before you start.</p>
+
+<h2>A rough five-year view</h2>
+<p>At about $17 a month billed yearly, Light comes to roughly $204 a year, or about $1,020 over five years, before taxes, domain renewals and the time spent building. Core at about $29 a month is roughly $348 a year, or $1,740 over five years.</p>
+<p>For comparison, FreeSite Company builds a custom, hand-coded website for free. You pay $9/month for the first 3 months, then $13/month, or $89/year, on a month-to-month basis, so you can cancel any time. Over five years at $89 a year, that's $445. These are different kinds of products: a subscription is a toolkit you use yourself, while I design and code the site for you and you own the code. If you want an online store, the <a href="/add-ons/">Commerce plan is $49/month</a>.</p>
+
+<h2>Which should you pick?</h2>
+<p>Wix can be a good fit if you enjoy building and editing your own site, want a drag-and-drop editor, and are comfortable with an ongoing subscription. A done-for-you site suits you better if you'd rather spend your time on customers. A few questions to ask yourself:</p>
+<ul>
+<li>Do you want to build it yourself, or have someone build it for you?</li>
+<li>Will you take payments or bookings on the site?</li>
+<li>What will it cost in year two and beyond, not just the first month?</li>
+<li>Do you want to own the code and be free to move it later?</li>
+</ul>
+<p>For more, see <a href="/blog/wix-vs-squarespace-vs-custom-website/">Wix vs Squarespace vs a custom website</a> and <a href="/blog/how-much-does-a-small-business-website-cost-canada/">what a small business website costs in Canada</a>.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you're weighing up Wix and curious what a custom site would look like for your business, I'm happy to show you. There's no cost to have it built and no obligation to keep it. Details are on the <a href="/wix-alternative-canada/">Wix alternative page</a> and the <a href="/plans">plans page</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.wix.com/blog/wix-premium-plans" rel="noopener" target="_blank">Wix Premium plans guide</a> (checked December 2026; prices approximate and subject to change)</li>
+<li><a href="https://www.canada.ca/en/revenue-agency.html" rel="noopener" target="_blank">Canada Revenue Agency</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-much-does-squarespace-cost-for-a-small-business-canada",
     title: "How Much Does Squarespace Really Cost a Small Business?",
     description:
