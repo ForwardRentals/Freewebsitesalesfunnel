@@ -2,6 +2,70 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-add-my-business-to-apple-maps-and-bing",
+    title: "How Do I Add My Business to Apple Maps and Bing?",
+    description:
+      "Google isn't the only place customers find you. Here's how to claim your free listings on Apple Maps and Bing, and why it's worth an hour of your time.",
+    date: "2026-12-09",
+    excerpt:
+      "Apple Business Connect and Bing Places for Business are both free tools that let you claim your listing. Here's how each works and what to have ready.",
+    body: `
+<p>Claim your business on Apple Business Connect for Apple Maps and on Bing Places for Business for Bing. Both are free, both take about an hour in total, and Bing can copy details from your Google Business Profile so you don't retype everything. Google matters most, but plenty of customers use an iPhone's built-in Maps or Bing without thinking about it, so it's worth being correct there too.</p>
+
+<h2>Why bother if you're already on Google?</h2>
+<p>If someone asks Siri for the nearest plumber or taps your street in Apple Maps, they see Apple's data, not Google's. If your hours, phone number or website are missing or out of date there, you can lose a customer without ever knowing it. I'm not claiming these listings will bring a flood of enquiries. They're a free way to make sure the basics are right wherever people look.</p>
+<p>If you haven't done Google yet, start there: see <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your Google Business Profile</a>. The other two are much quicker once that's done.</p>
+
+<h2>Apple Maps: Apple Business Connect</h2>
+<p>Apple describes <a href="https://www.apple.com/uk/newsroom/2023/01/introducing-apple-business-connect/" rel="noopener" target="_blank">Business Connect</a> as a free tool that lets businesses of all sizes claim their place cards and control how key information appears across Apple Maps and other Apple apps.</p>
+<p>The process, per Apple:</p>
+<ul>
+<li>Go to the Business Connect website on a desktop or laptop computer.</li>
+<li>Sign in with your existing Apple ID, or create a new one. I'd use one tied to the business rather than a personal account, so access isn't stuck with one person.</li>
+<li>Apple verifies your business, then you can claim your location and edit its place card.</li>
+</ul>
+<p>Apple's announcement doesn't spell out how verification works or how long it takes, so expect to be asked to prove you're connected to the business and give it a few days. Once claimed, you can add a logo and photos and update details like holiday hours.</p>
+
+<h2>Bing: Bing Places for Business</h2>
+<p>Microsoft's <a href="https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research" rel="noopener" target="_blank">Bing Places for Business</a> is described as a free online platform for creating and managing listings. In October 2025 Microsoft relaunched it with a faster import flow from Google Business Profile that keeps your name, hours and contact details, and moved the portal to bing.com/forbusiness.</p>
+<p>The simple route:</p>
+<ul>
+<li>Sign in to Bing Places with a Microsoft account.</li>
+<li>Choose to import from your Google Business Profile, and allow the connection when prompted.</li>
+<li>Review the imported details, fix anything missing, and add photos and your website link.</li>
+</ul>
+<p>Microsoft says a recommendation tool suggests things like photos, hours, a website link and social links. If a listing for your business already exists, you may need to claim it rather than create a new one, to avoid duplicates.</p>
+
+<h2>What to have ready</h2>
+<p>Whichever you use, the key is that your details match everywhere. Before you start, write down the exact version of:</p>
+<ul>
+<li>Business name, exactly as it appears on your sign and website</li>
+<li>Address (or service area, if you travel to customers) and phone number</li>
+<li>Hours, including any seasonal or holiday changes</li>
+<li>Website address</li>
+<li>Your logo and two or three good photos</li>
+<li>A short description of what you do and who you serve</li>
+</ul>
+<p>If you work from home and don't want your address shown, check my post on <a href="/blog/can-i-hide-my-home-address-on-google-business-profile/">hiding a home address on Google</a>, since each platform handles service-area businesses a bit differently.</p>
+
+<h2>Keep it consistent</h2>
+<p>The most common problem I see is the same business listed three slightly different ways: "Smith &amp; Sons Plumbing" on one, "Smith and Sons Plumbing Ltd." on another. Pick one version and copy it everywhere. When you change your hours or phone number, update all three listings, plus your website, the same day.</p>
+<p>Your website is the anchor for all of this. Every listing links back to it, so it should show the same name, address, phone number and hours, clearly, on a contact page. My <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC businesses</a> covers the rest of the basics.</p>
+
+<h2>What I can't promise</h2>
+<p>I can't tell you how much traffic you'll get from Apple Maps or Bing; it depends on your area and your customers. What I can say is that the listings are free and the main cost is an hour of your time.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish. I build custom, hand-coded websites for Canadian small businesses for free, and you only pay if you keep it ($9/month for the first 3 months, then $13/month, or $89/year, month-to-month, cancel any time). If you'd like a hand with listings, I offer <a href="/add-ons/">Google Business Profile setup</a> as an add-on, and the <a href="/plans">plans page</a> has the details.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.apple.com/uk/newsroom/2023/01/introducing-apple-business-connect/" rel="noopener" target="_blank">Apple Newsroom: Introducing Apple Business Connect</a></li>
+<li><a href="https://blogs.bing.com/search/October-2025/Introducing-the-New-Bing-Places-for-Business-Built-for-Business-Owners,-Powered-by-Research" rel="noopener" target="_blank">Bing Blogs: Introducing the new Bing Places for Business</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-much-does-wix-cost-for-a-small-business-canada",
     title: "How Much Does Wix Cost for a Small Business in Canada?",
     description:
