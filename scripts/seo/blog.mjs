@@ -2,6 +2,73 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-get-good-photos-for-my-small-business-website",
+    title: "How Do I Get Good Photos for My Business Website?",
+    description:
+      "You don't need a big budget for good website photos. Here's what to shoot, how to name and compress the files, and what Google says about photos and alt text.",
+    date: "2026-12-10",
+    excerpt:
+      "Real, sharp photos of your work, your team and your space beat stock images. Here's what to shoot with a phone, how to prepare the files, and when a pro is worth it.",
+    body: `
+<p>Use your own real photos, shot in good daylight, showing your work, your team and your space. A recent phone is plenty for most small businesses. Then give each file a descriptive name, compress it so it doesn't slow your site down, and add alt text that says what's in the picture. Hire a photographer only for the handful of shots that matter most, like your hero image and team portraits.</p>
+
+<h2>Why real photos beat stock photos</h2>
+<p>Customers are trying to decide whether to trust you. A generic photo of smiling people in an office could be any business anywhere. A photo of your truck, your finished deck or your front counter tells them you're real and local. Google asks for the same thing on your Business Profile: its guidelines say photos should be in focus and well lit, and should show reality rather than heavy alterations or excessive filters.</p>
+
+<h2>What to shoot</h2>
+<p>Google's own <a href="https://support.google.com/business/answer/6123536?hl=en" rel="noopener" target="_blank">photo tips for Business Profiles</a> are a handy shot list for a website too. They suggest, where they apply to you:</p>
+<ul>
+<li><strong>Exterior:</strong> at least three, from the directions customers approach, ideally at different times of day.</li>
+<li><strong>Interior:</strong> at least three that show what it's like to stand inside as a customer.</li>
+<li><strong>Products:</strong> at least three of your most popular items, evenly lit.</li>
+<li><strong>Photos at work:</strong> at least three of your team providing your services.</li>
+<li><strong>Team:</strong> at least three of management and staff, relaxed and personable.</li>
+<li><strong>Food and drink:</strong> at least three of popular items, if you serve them.</li>
+</ul>
+<p>Those counts are Google's suggestions for Business Profiles, not a rule for your website, but they're a good starting point. For a trade or service business, before-and-after shots of real jobs are often the most persuasive photos you can have. See my checklists for <a href="/blog/what-should-a-contractor-website-have/">contractors</a> and <a href="/blog/what-should-a-landscaper-website-have/">landscapers</a> for how that looks on a page.</p>
+
+<h2>Shooting good photos with a phone</h2>
+<ul>
+<li><strong>Use daylight.</strong> Near a window or outside in the morning or late afternoon beats any overhead light.</li>
+<li><strong>Clean the lens.</strong> A smudged lens is the most common cause of hazy photos.</li>
+<li><strong>Tidy the frame.</strong> Move the clutter, the cords and the garbage can before you press the button.</li>
+<li><strong>Shoot horizontally</strong> for website banners and vertically for social media, and take a few of each.</li>
+<li><strong>Take more than you need.</strong> Pick the best two or three out of every ten.</li>
+<li><strong>Get permission</strong> before publishing photos of customers or their homes.</li>
+</ul>
+
+<h2>Name your files properly</h2>
+<p>Google's <a href="https://developers.google.com/search/docs/appearance/google-images" rel="noopener" target="_blank">image guidance</a> suggests short, descriptive filenames, like a clear name for what's in the picture, rather than generic ones like IMG00023.JPG. So rename <em>IMG_4821.jpg</em> to something like <em>cedar-deck-squamish.jpg</em>.</p>
+
+<h2>Write useful alt text</h2>
+<p>Google calls alt text the most important metadata attribute for an image. It's a short description for people using screen readers, and it helps Google understand the picture. Describe what's actually there ("Cedar deck with glass railing at sunset"). Google specifically warns against stuffing keywords into alt text, which makes for a poor experience and can look like spam. For more on this side of things, see <a href="/blog/does-my-small-business-website-need-to-be-accessible-canada/">accessibility on a BC business website</a>.</p>
+
+<h2>Compress before you upload</h2>
+<p>Google notes that images are often the largest contributor to page size, so they're worth optimizing for speed while keeping quality high. A photo straight from a phone can be several megabytes, far more than a web page needs. Resize it to the size it will be shown at and compress it, or use a tool that does it for you. If your site feels sluggish on a phone, photos are the first place to look; I go through the rest in <a href="/blog/why-is-my-website-slow-on-phones/">why is my website slow on phones</a>.</p>
+<p>Google Search supports JPEG, PNG, WebP, AVIF and other formats, so you're not locked into one. Just make sure the file extension matches the real file type.</p>
+
+<h2>Photos for Google Business Profile</h2>
+<p>Google's help page lists JPG or PNG, a file size between 10 KB and 5 MB, and a recommended resolution of 720 by 720 pixels (250 by 250 pixels minimum). Your business has to be verified for photos to appear, so if you haven't done that yet, start with <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your Google Business Profile</a>.</p>
+
+<h2>When a professional is worth it</h2>
+<ul>
+<li>Your homepage hero image and team portraits.</li>
+<li>Food, product or interior shots where lighting really matters.</li>
+<li>Drone, video or aerial work you can't do yourself.</li>
+</ul>
+<p>Even then, you don't need a whole day's shoot: a short session for the key images, plus your own phone photos for the rest, is a sensible mix.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build your website for free, and you only pay if you keep it: $9/month for the first 3 months, then $13/month, or $89/year, month-to-month, cancel any time. I'll prepare and compress your photos so the site stays fast, and if you'd like help with the pictures themselves, photography and video are available as an <a href="/add-ons/">add-on</a>. Details are on the <a href="/plans">plans page</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/6123536?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Tips for business-specific photos</a></li>
+<li><a href="https://developers.google.com/search/docs/appearance/google-images" rel="noopener" target="_blank">Google Search Central: Image SEO best practices</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-add-my-business-to-apple-maps-and-bing",
     title: "How Do I Add My Business to Apple Maps and Bing?",
     description:
