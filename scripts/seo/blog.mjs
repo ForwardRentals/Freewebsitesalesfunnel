@@ -2,6 +2,60 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-respond-to-a-bad-google-review-small-business",
+    title: "How Do I Respond to a Bad Google Review?",
+    description:
+      "Got a bad Google review? Here's how to reply calmly, when you can report it to Google, and what you can't do, with steps from Google's own help pages.",
+    date: "2026-12-11",
+    excerpt:
+      "A bad review feels awful, but a calm, short reply can win more customers than the review loses. Here's what to say, when to report it, and what's off limits.",
+    body: `
+<p>Reply publicly, briefly and calmly, within a day or two if you can. Thank them, acknowledge the problem without arguing, and offer to fix it offline. You can't delete a review just because you disagree with it. You can only report it to Google if it breaks Google's content policies, like harassment, spam or someone else's personal information. Never offer anything in exchange for changing or removing a review.</p>
+
+<h2>Why your reply matters more than the review</h2>
+<p>A single one-star review rarely sinks a business. What future customers notice is how you handled it. A reply that's polite and specific tells them you take problems seriously. A defensive rant tells them the opposite. You're writing for the next person who reads it, not just the person who left it.</p>
+
+<h2>How to reply to a review</h2>
+<p>Per <a href="https://support.google.com/business/answer/3474050?hl=en" rel="noopener" target="_blank">Google's help page on reviews</a>, you reply from your Business Profile by choosing Read reviews, then Reply, typing your response and selecting Reply. Google checks replies against its content policies first, and says this usually takes up to 10 minutes. Once approved, your reply shows publicly under the review as coming from the business, and the reviewer is notified. You can edit or delete your own reply later.</p>
+
+<h2>A simple formula for the reply</h2>
+<ul>
+<li><strong>Thank them.</strong> "Thanks for letting us know."</li>
+<li><strong>Acknowledge it.</strong> "I'm sorry the appointment started 30 minutes late." Apologize for how they felt, without admitting things that aren't true.</li>
+<li><strong>Add one fact, if it helps.</strong> Keep it short and neutral. Don't relitigate the whole story.</li>
+<li><strong>Move it offline.</strong> "Please call me at the shop so I can make this right."</li>
+</ul>
+<p>An example: "Thanks for the feedback, Sam. I'm sorry the repair took longer than we quoted. That's on us, and I'd like to hear more. Please call me directly and I'll look into it." That's three sentences, and it makes you look good to everyone reading.</p>
+
+<h2>What not to do in a reply</h2>
+<ul>
+<li><strong>Don't argue or blame the customer.</strong> Even if you're right, you lose in public.</li>
+<li><strong>Don't share private details.</strong> Don't mention their full name, order or personal information in a public reply. Keep specifics for the phone call.</li>
+<li><strong>Don't reply while angry.</strong> Wait an hour, then write it.</li>
+</ul>
+
+<h2>When you can report a review</h2>
+<p>Google says that if you believe a review violates its content policies, you can flag it. According to Google's page on <a href="https://support.google.com/business/answer/4596773?hl=en" rel="noopener" target="_blank">reporting inappropriate reviews</a>, only reviews that break the policies can be removed, and you shouldn't report a review just because you disagree with it. You report from the review itself by selecting Report and choosing the reason. A report can show as pending, or come back as "no policy violation", and there's an option to appeal.</p>
+<p>Google's <a href="https://support.google.com/business/answer/2622994?hl=en" rel="noopener" target="_blank">prohibited and restricted content policy</a> covers things like harassment, offensive content, unsubstantiated criminal allegations and posting someone's personal information without consent. A review from a real customer who had a bad experience is generally not something you can have removed, even if you think it's unfair. If you suspect the reviewer never used your business, say so calmly in your reply and report it.</p>
+
+<h2>What's off limits for you</h2>
+<p>You can ask customers for genuine reviews, but Google's policy says you can't offer incentives for reviews or for changing or removing negative ones, and you can't discourage critical feedback. No discounts for deleting a review, and no "review gating" where you only ask happy customers. If you want a steady supply of honest reviews so one bad one carries less weight, see <a href="/blog/how-do-i-get-more-google-reviews-for-my-small-business/">how to get more Google reviews</a>.</p>
+
+<h2>Use the review to fix something</h2>
+<p>Sometimes the review is right. If three people mention slow replies, that's a process problem. A good way to catch issues before they become reviews is to answer every enquiry quickly; I wrote about that in <a href="/blog/how-do-i-follow-up-with-website-enquiries-small-business/">following up with website enquiries and quotes</a>.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build custom, hand-coded websites for Canadian small businesses for free, and you only pay if you keep the site: $9/month for the first three months, then $13/month, or $89/year, month-to-month, cancel any time. A good site gives your best reviews and photos a proper home beyond Google. If that sounds useful, see the <a href="/plans">plans</a> or get in touch.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/3474050?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Read and reply to reviews</a></li>
+<li><a href="https://support.google.com/business/answer/4596773?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Report inappropriate reviews</a></li>
+<li><a href="https://support.google.com/business/answer/2622994?hl=en" rel="noopener" target="_blank">Google Business Profile policy: Prohibited and restricted content</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-get-good-photos-for-my-small-business-website",
     title: "How Do I Get Good Photos for My Business Website?",
     description:
