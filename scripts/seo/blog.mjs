@@ -2,6 +2,70 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-choose-google-business-profile-categories",
+    title: "How Do I Choose Google Business Profile Categories?",
+    description:
+      "Pick one specific primary category, add only a few extras, and keep them honest. Here's how to choose and change your Google Business Profile categories.",
+    date: "2026-12-12",
+    excerpt:
+      "Your categories help decide which searches you show up for. Here's how to pick the right primary category, how many extras to add, and how to change them.",
+    body: `
+<p>Choose the most specific primary category that describes your main business, then add only a few extra categories for services you genuinely offer. Google's advice is to pick the closest fit, and its own example is choosing "Nail salon" instead of "Salon". You can't invent your own category, and Google says the categories you choose affect your local ranking.</p>
+
+<h2>Why categories matter</h2>
+<p>When someone searches "plumber near me" or "yoga studio in Squamish", Google has to decide which businesses match. Google's help page says the categories you select affect your local ranking, and it lists relevance as one of the factors, along with distance and prominence. Your categories are one of the clearest signals you give about what you do. They can also decide which extra features show up on your profile, like booking or menu buttons, because those options depend on your business type.</p>
+
+<h2>Step 1: Pick the primary category</h2>
+<p>Google tells you to select the primary category that best describes your business. Think about what brings in most of your customers, not everything you could do. A few rules of thumb:</p>
+<ul>
+<li><strong>Go specific.</strong> "Kitchen remodeler" tells Google more than "Contractor". "Italian restaurant" says more than "Restaurant".</li>
+<li><strong>Use a general category only if nothing specific fits.</strong> Google's guidance is to use a more general option when there isn't a specific one.</li>
+<li><strong>Pick from the list.</strong> You choose from Google's categories as you type. You can't create your own, so try a few different words to find the closest one.</li>
+</ul>
+
+<h2>Step 2: Add a few extra categories</h2>
+<p>Additional categories are for other things you really do. Google's page doesn't give a maximum number, but it says not to select a category for every product or service. Its example is a grocery store with a bakery and a deli: the primary category is "Grocery store", with "Bakery" and "Deli" added as extras.</p>
+<p>For a small business, that usually means two or three extras at most. A hair salon might add "Barber shop" if it offers cuts for men. A landscaper might add "Snow removal service" if they plow in winter. If you only did it once, or you'd turn the job down, leave it off.</p>
+
+<h2>A quick example</h2>
+<p>Say you run a small shop in Squamish that mostly repairs bikes but also sells a few accessories. Your customers are searching for repairs, so your primary category should reflect that, such as a bicycle repair shop if Google offers one that fits. A bike shop or bicycle store could be a reasonable extra if you also sell. You wouldn't add categories for every brand of helmet you stock. The test is simple: would a customer searching for that category be happy to find you? If not, skip it.</p>
+<p>Categories are also worth checking after a big change, like adding a new service line, moving from mobile work to a storefront, or dropping something you no longer offer. Five minutes of editing keeps your profile honest and your search visibility pointed at the work you want.</p>
+
+<h2>Don't borrow categories from someone else</h2>
+<p>Google says a separately owned and operated department inside your location should have its own Business Profile, and you shouldn't add its categories to yours. Its example is a health club with an independently run café: the café gets its own profile with "Café" as the primary category. The same goes for a business renting space inside yours.</p>
+
+<h2>How to change your categories</h2>
+<p>Following <a href="https://support.google.com/business/answer/7249669?hl=en" rel="noopener" target="_blank">Google's help page on categories</a>:</p>
+<ul>
+<li>Open your Business Profile and select Edit profile.</li>
+<li>Next to "Business category", select Edit and choose a new primary category.</li>
+<li>To add one, select Add another category and pick it from the list. To remove one, use its Remove icon.</li>
+<li>Select Save.</li>
+</ul>
+<p>Google also warns that after you add or edit a category, you might be asked to verify your business again. If you haven't confirmed your listing yet, start with <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your Google Business Profile</a>, and make your changes once you're verified.</p>
+
+<h2>Keep everything telling the same story</h2>
+<p>Categories work best when they match the rest of your online presence. Your <a href="/blog/how-do-i-write-a-google-business-profile-description/">profile description</a>, your website pages and your categories should all describe the same services. If your profile says "Kitchen remodeler" and your website never mentions kitchens, you're sending mixed signals. Our <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC small businesses</a> covers the other pieces, like consistent name, address and phone details.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li><strong>Stuffing in categories.</strong> More isn't better. Google says to avoid choosing one for every product or service.</li>
+<li><strong>Choosing a vague primary.</strong> "Store" or "Service" gives Google little to work with.</li>
+<li><strong>Never revisiting them.</strong> If your business shifts from general repairs to mostly one specialty, update your primary category to match.</li>
+<li><strong>Changing them constantly.</strong> Since a change can trigger re-verification, make a considered edit rather than testing a new category every week.</li>
+</ul>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build custom, hand-coded websites for Canadian small businesses for free, and you only pay if you keep the site: $9/month for the first three months, then $13/month, or $89/year, month-to-month, cancel any time. I write each page around the same services your profile lists, and I can help with <a href="/add-ons/">Google Business Profile setup</a> if you'd like a hand. If you're curious, see the <a href="/plans">plans</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/7249669?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Edit your business category</a></li>
+<li><a href="https://support.google.com/business/answer/7091?hl=en" rel="noopener" target="_blank">Google Business Profile Help: Tips to improve your local ranking</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-respond-to-a-bad-google-review-small-business",
     title: "How Do I Respond to a Bad Google Review?",
     description:
