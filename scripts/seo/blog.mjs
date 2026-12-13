@@ -2,6 +2,72 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-does-google-decide-who-shows-up-near-me-searches",
+    title: "How Does Google Decide Who Shows Up in \"Near Me\" Searches?",
+    description:
+      "Google ranks local results by relevance, distance and prominence. Here's what each means, what you can improve for free, and why you can't pay for a top spot.",
+    date: "2026-12-13",
+    excerpt:
+      "Google picks \"near me\" results using relevance, distance and prominence. Here's what each one means and what a small business can actually do about it.",
+    body: `
+<p>Google decides who shows up in "near me" searches using three main things: <strong>relevance</strong> (how well your profile matches what the person typed), <strong>distance</strong> (how far you are from them) and <strong>prominence</strong> (how well known you are). That's straight from Google's own help page. You can't change where the searcher is standing, but you can improve the other two, and none of it costs money.</p>
+
+<h2>Can I pay to rank higher in the map results?</h2>
+<p>No. Google says plainly that there's no way to request or pay for a better local ranking. Ads are a separate thing and are labelled as ads. If anyone offers to "guarantee" you a top spot in the free map results for a fee, be sceptical.</p>
+
+<h2>1. Relevance: does your profile match the search?</h2>
+<p>Relevance is how well your Business Profile matches what someone is searching for. Google says that complete, detailed information helps it understand your business and match you to the right searches. In practice that means:</p>
+<ul>
+<li>Choosing the most specific primary category you can. I walk through that in <a href="/blog/how-do-i-choose-google-business-profile-categories/">How Do I Choose Google Business Profile Categories?</a></li>
+<li>Filling in your hours, address or service area, phone number, services and attributes.</li>
+<li>Writing a clear description of what you actually do.</li>
+</ul>
+<p>Your website supports this too. If your site has a page for each service and says plainly which towns you serve, there's no guesswork about what you do and where.</p>
+
+<h2>2. Distance: why a business farther away can still beat you</h2>
+<p>Distance is how far each business is from the person searching. If they haven't shared their location, Google uses what it knows about where they probably are. Someone standing in downtown Squamish will see different results from someone searching in Whistler, even for the exact same words.</p>
+<p>Distance is the one factor you mostly can't influence, and it explains a lot of frustration. A competitor with a shop closer to the searcher can show up above you for that one search. The fix isn't to fight it. Be the best match for the searches that happen near you, and make sure your profile covers the areas you really serve. If you travel to customers, see <a href="/blog/can-i-hide-my-home-address-on-google-business-profile/">Can I Hide My Home Address on Google Business Profile?</a> for how service areas work.</p>
+<p>One thing not to do: don't move your pin or invent an address in a bigger town to look closer. Your listing has to reflect a real location or a real service area, and misleading details can get a profile suspended.</p>
+
+<h2>3. Prominence: how well known you are</h2>
+<p>Prominence means how well known a business is. Google says it also considers links from other websites, and that review count and ratings factor into local ranking. More reviews and positive ratings can help your local ranking, and replying to reviews shows customers you value their feedback.</p>
+<p>That gives you a short list of things to do:</p>
+<ul>
+<li><strong>Ask for reviews</strong> after a good job, with your Google review link. My guide on <a href="/blog/how-do-i-get-more-google-reviews-for-my-small-business/">getting more Google reviews</a> has wording you can borrow.</li>
+<li><strong>Reply to every review</strong>, including the bad ones. See <a href="/blog/how-do-i-respond-to-a-bad-google-review-small-business/">how to respond to a bad review</a>.</li>
+<li><strong>Get mentioned by real local sources</strong>, like your chamber of commerce, local events you sponsor and suppliers who list their stockists.</li>
+<li><strong>Have a website that links back and forth</strong> with your profile, so Google can see they belong together.</li>
+</ul>
+
+<h2>A realistic way to think about it</h2>
+<p>Nobody outside Google knows the exact weighting of these factors, and it can change, so be wary of anyone who claims to. What you can count on is the principle: be complete, be accurate, be easy to match to a search, and be a business real people talk about.</p>
+<p>A simple monthly routine covers most of it:</p>
+<ul>
+<li>Check your hours and any holiday or seasonal changes.</li>
+<li>Add a few new photos.</li>
+<li>Reply to any new reviews.</li>
+<li>Look at the search terms people use to find you in your profile's performance numbers, and make sure your website mentions them naturally.</li>
+</ul>
+<p>For the full setup list, my <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC businesses</a> goes step by step.</p>
+
+<h2>Common reasons a business doesn't show up</h2>
+<ul>
+<li>The profile isn't verified, or it was suspended. Start with <a href="/blog/why-isnt-my-business-showing-up-on-google/">Why Isn't My Business Showing Up on Google?</a></li>
+<li>A very general category, so Google can't tell which searches you fit.</li>
+<li>Thin or inconsistent information, like a missing phone number or old hours.</li>
+<li>Few or no reviews compared with nearby competitors.</li>
+</ul>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish. I build Canadian small businesses a custom, hand-coded website for free, with clear service pages, your service area spelled out and a fast mobile experience that lines up with your Google Business Profile. You see it finished before you pay anything. If you keep it, it's $9/month (then $13/month after three months, or $89/year), month-to-month, cancel any time, and you own the code. I can also help set up your Google Business Profile as an add-on; the options are on the <a href="/add-ons/">add-ons page</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/7091" rel="noopener" target="_blank">Google Business Profile Help: Tips to improve your local ranking on Google</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-choose-google-business-profile-categories",
     title: "How Do I Choose Google Business Profile Categories?",
     description:
