@@ -2,6 +2,83 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-set-up-google-search-console-for-my-small-business-website",
+    title: "How Do I Set Up Google Search Console for My Website?",
+    description:
+      "Google Search Console is free and shows whether Google can find your pages and what people search to reach you. Here's how to set it up and what to check.",
+    date: "2026-12-14",
+    excerpt:
+      "Google Search Console is a free tool that shows whether Google can find your website and which searches bring people to it. Here's how to set it up in about ten minutes.",
+    body: `
+<p>To set up Google Search Console, sign in with a Google account, add your website as a property, prove you own it (usually by adding a DNS record or a small tag), then submit your sitemap. It's free, and it's the closest thing you'll get to Google telling you directly how it sees your site. I walk through each step below, in plain language.</p>
+
+<h2>What is Google Search Console?</h2>
+<p>Google describes Search Console as a free service that helps you monitor, maintain and troubleshoot your site's presence in Google Search results. You don't have to sign up to appear in Google, but it helps you understand how Google sees your site. According to Google, it can:</p>
+<ul>
+<li>Check whether Google can find and crawl your site.</li>
+<li>Surface indexing problems and let you request that new or updated pages be indexed.</li>
+<li>Show how often your site appears in search, which searches bring it up and how often people click through.</li>
+<li>Send alerts about indexing, spam or other issues.</li>
+<li>Show which sites link to yours.</li>
+</ul>
+<p>If you've ever wondered whether your site is even in Google, this is where you find out. It pairs well with my post on <a href="/blog/why-isnt-my-business-showing-up-on-google/">why your business might not be showing up on Google</a>.</p>
+
+<h2>Step 1: Add your website as a property</h2>
+<p>Go to Search Console and sign in with the Google account you want to own the data. Use a business account you'll keep long term, not a staff member's personal one. Search Console offers two kinds of property:</p>
+<ul>
+<li><strong>Domain property:</strong> covers your whole domain, including every subdomain and both http and https.</li>
+<li><strong>URL-prefix property:</strong> covers only the exact address you enter, such as https://www.yourbusiness.ca/.</li>
+</ul>
+<p>If you own your domain and can reach its DNS settings, the Domain property is the tidier choice. If you can't, a URL-prefix property is fine.</p>
+
+<h2>Step 2: Prove you own the site</h2>
+<p>Google needs to confirm the site is yours. Per Google's verification guide, the methods are:</p>
+<ul>
+<li><strong>DNS record (through your domain provider):</strong> the only way to verify a Domain property. It also works for URL-prefix properties.</li>
+<li><strong>HTML file upload:</strong> URL-prefix only.</li>
+<li><strong>HTML tag:</strong> a small line of code added to your home page. URL-prefix only.</li>
+<li><strong>Google Analytics or Google Tag Manager:</strong> URL-prefix only, and you need edit or publish rights on that account or container.</li>
+</ul>
+<p>Google doesn't pick one best method for everyone. Choose the simplest one you can actually do. If your domain is registered somewhere you can log in, the DNS record is a one-time job: Google gives you a line of text to paste into a DNS record, and you can leave it there. If you can't log in to your domain account, sort that out first. My guide on <a href="/blog/how-do-i-transfer-my-domain-name-to-a-new-provider-canada/">moving a domain to a new provider</a> covers the basics of keeping control of your own domain.</p>
+
+<h2>Step 3: Submit your sitemap</h2>
+<p>A sitemap is a file listing the pages on your site. Google's documentation is clear that it isn't required, and that submitting one is "merely a hint" and doesn't guarantee Google will use it to crawl your URLs. It's still a tidy way to point Google at your pages. In Search Console, open the Sitemaps report, enter your sitemap address (often /sitemap.xml) and submit. You can also list it in your robots.txt file.</p>
+
+<h2>Step 4: Check whether your key pages are in Google</h2>
+<p>Use the URL Inspection tool, paste in the full address of your home page and your main service pages, and read the result. It tells you how Google discovered the page, when it was last crawled and whether it's eligible to appear in search. Google is careful to say that "on Google" means <em>eligible</em> to appear, not guaranteed to rank.</p>
+<p>If a page is new or you've just changed it, you can click <strong>Request indexing</strong>. A few honest caveats from Google's own help page:</p>
+<ul>
+<li>Indexing usually takes about a day but can take much longer, and Google also mentions a week or two.</li>
+<li>Requesting indexing doesn't guarantee the page will show up.</li>
+<li>You can't request indexing for a page the live test shows as non-indexable.</li>
+<li>There are daily limits on requests per property, so don't spam it.</li>
+</ul>
+
+<h2>Step 5: Look at the Performance report</h2>
+<p>After a few days or weeks of data, the Performance report shows the searches that brought your site up, how many times you appeared, how many people clicked and which pages they landed on. For a small business, three things are worth a look:</p>
+<ul>
+<li><strong>Searches with your business name:</strong> people already looking for you.</li>
+<li><strong>Searches with a service and a town:</strong> "roofing Pemberton", "yoga Squamish". If you appear but nobody clicks, your page title may need work.</li>
+<li><strong>Pages with no impressions:</strong> a service page nobody sees may need more helpful text or a link from other pages.</li>
+</ul>
+<p>Don't obsess over daily ups and downs. Check once a month, note what changed, and fix one thing at a time.</p>
+
+<h2>Search Console and your Google Business Profile</h2>
+<p>These are two separate things. Search Console is about your website in regular search results. Your Business Profile is what shows in the map and local listings. You need both, and they should agree on your name, hours and services. If you haven't claimed yours yet, start with <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your Google Business Profile</a>.</p>
+
+<h2>What if I don't want to do this myself?</h2>
+<p>That's completely reasonable. It's a ten-minute job once you have access to your domain, but the access part trips people up. If you're a FreeSite Company client, I build your site with a sitemap and clean page titles already in place, and I'm happy to help you get Search Console connected. You can see <a href="/plans">how the free website works</a>: you pay $9/month for the first 3 months, then $13/month (or $89/year), it's month-to-month, cancel any time, and you own the code. If you need a domain of your own first, you can <a href="/domains">search for one here</a> ($18/year).</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/webmasters/answer/9128668">Google: About Search Console</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9008080">Google: Verify your site ownership</a></li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap">Google Search Central: Build and submit a sitemap</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9012289">Google: URL Inspection tool</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-does-google-decide-who-shows-up-near-me-searches",
     title: "How Does Google Decide Who Shows Up in \"Near Me\" Searches?",
     description:
