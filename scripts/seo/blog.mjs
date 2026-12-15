@@ -2,6 +2,74 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "whats-the-difference-between-a-domain-name-and-web-hosting",
+    title: "Domain Name vs Web Hosting: What's the Difference?",
+    description:
+      "A domain name is your web address; hosting is where your website lives. Here's how they differ, who should own each, and how to avoid losing your site.",
+    date: "2026-12-15",
+    excerpt:
+      "Your domain is your address and your hosting is the building. Here's how the two fit together, why you should own your domain, and how to avoid losing it.",
+    body: `
+<p>A <strong>domain name</strong> is your web address, like yourbusiness.ca. <strong>Web hosting</strong> is the computer (server) where your website's files actually live. You need both for a website to work, and they don't have to come from the same company. The one thing I'd insist on: the domain should be registered in your name.</p>
+
+<h2>The simplest way to picture it</h2>
+<p>Think of a shop. The domain is the street address. The hosting is the building and the lease. The website itself is everything inside: the shelves, the signs, the products.</p>
+<p>When someone types your address into a browser, the domain tells the internet which server to ask, and the host sends back your pages. If either piece is missing, nothing loads.</p>
+
+<h2>What a domain name is</h2>
+<p>A domain is something you register, usually through a company called a registrar. According to ICANN, the organization that coordinates the domain system, a registration lasts for a set period, typically between one and ten years, and you need to renew it through your registrar before it expires. If you don't, you can lose it, and ICANN itself can't transfer a lapsed name back to you.</p>
+<p>A few practical points:</p>
+<ul>
+<li><strong>It's rented, not bought outright.</strong> You keep it by renewing it.</li>
+<li><strong>Your contact details need to be accurate.</strong> Registrants are expected to keep them current, and expiry reminders go to the email on the record.</li>
+<li><strong>The email on the account matters.</strong> If it's an old address you no longer check, you may never see the renewal notice.</li>
+</ul>
+
+<h2>What web hosting is</h2>
+<p>Hosting is the service that stores your site's files and delivers them to visitors. Good hosting keeps your site online, serves it quickly, and includes security basics like HTTPS. Hosting is where a lot of speed comes from; I cover that in <a href="/blog/why-is-my-website-slow-on-phones/">why websites are slow on phones</a>.</p>
+<p>You can change hosts without changing your domain. You point the domain at the new host, and visitors never notice. That flexibility is exactly why the two are separate.</p>
+
+<h2>Where people get caught out</h2>
+<p>Most of the horror stories I hear aren't about hosting. They're about the domain:</p>
+<ul>
+<li><strong>The web designer registered it in their own name.</strong> When the relationship ends, so does your access, and you have to ask permission to use your own business address.</li>
+<li><strong>It's tied to a personal email that no longer works.</strong> Renewal notices go nowhere.</li>
+<li><strong>Auto-renew is off, or the card on file expired.</strong> The domain quietly lapses.</li>
+<li><strong>Nobody knows which company holds it.</strong> A former employee or relative set it up years ago.</li>
+</ul>
+
+<h2>How to check what you have</h2>
+<ol>
+<li>Find out which registrar holds your domain. A public lookup (a "WHOIS" or RDAP search) will usually show the registrar.</li>
+<li>Log in to that account. If you can't, start recovering access now, while nothing is urgent.</li>
+<li>Confirm the registrant name is you or your business.</li>
+<li>Check the expiry date, turn on auto-renew, and make sure the payment card is current.</li>
+<li>Put a business email you actually read on the account.</li>
+</ol>
+<p>If you ever want to change registrars, <a href="/blog/how-do-i-transfer-my-domain-name-to-a-new-provider-canada/">here's how a domain transfer works</a>.</p>
+
+<h2>A quick example</h2>
+<p>Say you run a plumbing business in Squamish. You register squamishplumbing.ca and keep it in your own account. Your website sits on a host, and your email runs through a mail service. Three services, one domain tying them together. If you later change web designers, you keep the domain, point it at the new host, and your address, your email and your Google listing all stay exactly as they were.</p>
+<p>Now picture the opposite: the designer registered the domain, and you've fallen out. You can't change where it points, can't move your email, and may have to start over with a new address that customers and Google don't recognize. That's why I'd rather you hold the keys yourself.</p>
+
+<h2>Do I need to buy them separately?</h2>
+<p>Not necessarily. Many website builders bundle a domain and hosting in one plan, and some include a free domain for the first year with a renewal price after that, so check the renewal price rather than just the first-year one. Prices vary by provider and plan, so compare the full yearly cost.</p>
+<p>Bundling is convenient, but make sure you can still log in to the domain account yourself and that you could move the domain later. If you're choosing between extensions, my post on <a href="/blog/should-i-get-a-dot-ca-or-dot-com-domain-for-my-canadian-business/">.ca or .com</a> may help.</p>
+
+<h2>What about email?</h2>
+<p>Email at your own domain (you@yourbusiness.ca) is a separate service again, though it uses the same domain. It looks more professional than a free webmail address, and you can set it up without moving your website. I wrote a plain guide on <a href="/blog/how-do-i-get-a-business-email-with-my-own-domain/">getting business email with your own domain</a>.</p>
+
+<h2>How FreeSite Company handles it</h2>
+<p>I'm Jeremy, a web designer in Squamish, BC. I build Canadian small businesses a custom, hand-coded website for free, and hosting is part of that. If you keep the site, it's $9/month for the first three months, then $13/month (or $89/year), month-to-month, cancel any time, and you own the code. If you need a domain, you can <a href="/domains">search for one here</a> at $18/year. If you already have one, I'm happy to point it at your new site. No pressure either way.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.icann.org/resources/pages/renew-domain-name-2018-12-07-en">ICANN: Renewing Domain Names</a></li>
+<li><a href="https://www.icann.org/resources/pages/whois-data-accuracy-2017-06-20-en">ICANN: WHOIS Data and Accuracy</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-set-up-google-search-console-for-my-small-business-website",
     title: "How Do I Set Up Google Search Console for My Website?",
     description:
