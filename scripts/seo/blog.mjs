@@ -2,6 +2,79 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-add-posts-to-my-google-business-profile",
+    title: "How Do I Add Posts to My Google Business Profile?",
+    description:
+      "Google Business Profile posts let you share updates, offers and events on Search and Maps. Here's how to add one, how long it stays up, and what to avoid.",
+    date: "2026-12-16",
+    excerpt:
+      "Posts are short updates, offers or events that show on your Google profile. Here's how to publish one, how long it stays visible, and the rules to follow.",
+    body: `
+<p>You add a post from your Business Profile: open <strong>Posts</strong>, choose <strong>Add post</strong>, pick Update, Offer or Event, fill in the details and select <strong>Post</strong>. It takes a few minutes, it's free, and it shows on your profile in Google Search and Maps once it's live. Your profile has to be verified first, because posts from an unverified profile stay pending.</p>
+
+<h2>The three kinds of post</h2>
+<p>According to <a href="https://support.google.com/business/answer/7662907" rel="noopener" target="_blank">Google's help page on posts</a>, there are three types:</p>
+<ul>
+<li><strong>Update:</strong> general news. It can include a description, a photo or video, and an optional button that links to your website so people can book, order or learn more.</li>
+<li><strong>Offer:</strong> a sale or deal. It needs a title plus start and end dates and times, and it automatically gets a "View Offer" button. You can add a coupon code, link and terms.</li>
+<li><strong>Event:</strong> something happening at your business. It needs a title and start and end dates and times. If you leave the times off, Google shows the event as lasting 24 hours on those dates.</li>
+</ul>
+
+<h2>How to add a post, step by step</h2>
+<ol>
+<li>Go to your Business Profile and select <strong>Posts</strong>, then <strong>Add post</strong>.</li>
+<li>Choose Update, Offer or Event.</li>
+<li>Add the optional extras, such as a button or coupon code.</li>
+<li>Fill in the details. You can schedule a date and time, or set the post to repeat using the "Repeats" dropdown.</li>
+<li>Select <strong>Post</strong>. If you manage more than one profile, Google lets you share it to several at once or skip that and post to just one.</li>
+</ol>
+<p>To change or remove a post later, open Posts, use the More menu on that post and choose Edit or Delete.</p>
+
+<h2>How long does a post stay up?</h2>
+<p>Google says posts older than 6 months are archived unless you set a date range. Each post also has a status:</p>
+<ul>
+<li><strong>Live:</strong> customers can see it on Search and Maps.</li>
+<li><strong>Pending:</strong> not visible yet. It may still be processing, or your profile may not be verified. See <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your Google Business Profile</a>.</li>
+<li><strong>Not approved:</strong> it broke a content policy and customers can't see it.</li>
+</ul>
+
+<h2>What not to put in a post</h2>
+<p>Google's page asks for a few things:</p>
+<ul>
+<li>Keep it professional, respectful and family-friendly, with no sexually explicit content or offensive language.</li>
+<li>Link only to trusted websites. Links to malware, phishing or pornographic material aren't allowed.</li>
+<li>If you're in a regulated industry, you can still post, but not about the regulated products.</li>
+<li>Be careful with phone numbers in the description. Google says one may cause a rejection if it can't be verified as connected to your business. Use the button or your profile's phone field instead.</li>
+</ul>
+<p>Google's page doesn't give character limits or photo sizes, so I won't quote any. If an image looks cropped, try a different one, and check the <a href="https://support.google.com/business/answer/6103862" rel="noopener" target="_blank">photo and video guidelines</a> for the formats Google accepts.</p>
+
+<h2>What's worth posting</h2>
+<p>I can't tell you posts will move your ranking, and Google's page doesn't say they do. What they do reliably is make your profile look current to the person who's about to call or visit. A few ideas that suit a local business:</p>
+<ul>
+<li>A seasonal offer with real dates, such as a winter tune-up or a spring clean-up booking window.</li>
+<li>A new service, product or team member, with one clear photo.</li>
+<li>An event: a workshop, open house, sale day or pop-up.</li>
+<li>A heads-up about changed hours. For statutory holidays, though, use your actual holiday hours, covered in <a href="/blog/how-do-i-set-holiday-hours-on-google-business-profile/">this guide</a>.</li>
+</ul>
+<p>Offers are also the right home for discounts. Google's description guidance says to leave prices and sales out of your business description, so a post is where "20% off this month" belongs.</p>
+
+<h2>Make the button count</h2>
+<p>A post button is only useful if the page behind it is. Send people to a page that answers the question the post raised: the booking page for a seasonal special, the service page for a new offering. If you offer <a href="/online-booking-website/">online booking</a>, link straight to it so someone can act in a couple of taps on their phone. A button that lands on a slow or confusing page wastes the click, which is why I'd also look at <a href="/blog/why-is-my-website-slow-on-phones/">why a site feels slow on phones</a>.</p>
+
+<h2>A simple routine</h2>
+<p>You don't need to post daily. Once or twice a month is a realistic rhythm for most owners, and the scheduling option lets you write a few in one sitting. Pair it with the habits in the <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC</a>: accurate hours, real photos, and replies to reviews.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you'd like your Google profile and website to say the same thing, I can help with <a href="/add-ons/">Google Business Profile setup</a> and build you a custom website for free. You only pay if you keep it, on a month-to-month basis you can cancel any time. Have a look at the <a href="/plans">plans</a> if you're curious.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/7662907" rel="noopener" target="_blank">Google Business Profile Help: Add posts to your Business Profile</a></li>
+<li><a href="https://support.google.com/business/answer/6103862" rel="noopener" target="_blank">Google Business Profile Help: Add photos and videos</a></li>
+</ul>
+`,
+  },
+  {
     slug: "whats-the-difference-between-a-domain-name-and-web-hosting",
     title: "Domain Name vs Web Hosting: What's the Difference?",
     description:
