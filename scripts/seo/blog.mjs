@@ -2,6 +2,77 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "what-photos-should-i-add-to-my-google-business-profile",
+    title: "What Photos Should I Add to My Google Business Profile?",
+    description:
+      "Which photos to add to your Google Business Profile, Google's file size and resolution rules, the 30-second video limit, and what to avoid so they get approved.",
+    date: "2026-12-17",
+    excerpt:
+      "Photos are one of the easiest ways to make your Google Business Profile look alive. Here's what to upload, what Google requires, and what to skip.",
+    body: `
+<p>Add a clear logo, a cover photo that best represents your business, an exterior shot so people can recognize the place, and real photos of your products, services and work. Google accepts JPG or PNG files between 10 KB and 5 MB, recommends 720 x 720 pixels, and wants photos that are in focus, well lit and true to reality. Here's how I'd go about it.</p>
+
+<h2>Google's technical requirements</h2>
+<p>These come from Google's own Business Profile help page, so check it if you want to be sure nothing has changed:</p>
+<ul>
+<li><strong>Format:</strong> JPG or PNG.</li>
+<li><strong>File size:</strong> 10 KB to 5 MB.</li>
+<li><strong>Resolution:</strong> 720 pixels tall by 720 wide is recommended. The minimum is 250 by 250.</li>
+<li><strong>Quality:</strong> in focus, well lit, and without heavy edits or excessive filters. Google says images should represent reality.</li>
+<li><strong>Video:</strong> up to 30 seconds, up to 75 MB, 720p or higher.</li>
+</ul>
+
+<h2>The photos worth adding first</h2>
+<h3>1. Your logo</h3>
+<p>Google uses your logo to help customers recognize your business. Use a clean, square version that still reads when it's small.</p>
+
+<h3>2. A cover photo</h3>
+<p>This is meant to be the image that best represents your business. Choose one that shows what you actually do: a finished job, a busy dining room, a bike on the stand. Keep in mind that Google says the cover photo may not always be the first image people see, so every photo you upload should be one you're happy with.</p>
+
+<h3>3. An exterior photo</h3>
+<p>Google recommends an exterior shot because it helps customers recognize your business when they show up. If you work from home or travel to customers, skip the house itself. Use a photo of your van, your signage or your work instead. If you're worried about showing your address, my post on <a href="/blog/can-i-hide-my-home-address-on-google-business-profile/">hiding your home address on Google</a> explains your options.</p>
+
+<h3>4. Products, services and your work</h3>
+<p>Google lists storefront, products and services as things to show. For a trades business that means finished jobs. For a restaurant, the food and the room. For a clinic or studio, the space and the treatment rooms. Real photos beat stock images, and customers can tell the difference.</p>
+
+<h3>5. People</h3>
+<p>A friendly photo of you or your team, in uniform or at work, helps a stranger decide to get in touch. Get everyone's permission first.</p>
+
+<h2>What to avoid</h2>
+<ul>
+<li>Blurry, dark or heavily filtered photos. Google says it may not approve them.</li>
+<li>Duplicates. If an upload doesn't appear, check whether you've already added it before trying again.</li>
+<li>Anything that breaks Google's content policy.</li>
+<li>Photos of customers or their homes without permission.</li>
+</ul>
+<p>Flagged photos are marked "Not approved" and won't show on Search or Maps.</p>
+
+<h2>How to add them</h2>
+<p>On a computer, search for your business name and city on Google Search or Maps, click <strong>Photos</strong>, then <strong>Add photos</strong>, and pick your files. For a logo or cover photo, use <strong>Add a cover photo</strong> or <strong>Add a logo</strong> from the same Photos screen. Two things to know from Google: photos only appear publicly once your profile is verified (see <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your profile</a>), and new uploads can take 24 to 48 hours to show up.</p>
+
+<h2>Simple tips for taking them</h2>
+<ul>
+<li><strong>Use daylight.</strong> Shoot near a window or outdoors in the morning or late afternoon. Dark photos taken under harsh lights rarely look good.</li>
+<li><strong>Clean up first.</strong> Clear clutter from counters, dashboards and job sites before you take the picture.</li>
+<li><strong>Hold the phone steady.</strong> Wipe the lens, tap to focus, and take a few shots of each subject so you can pick the sharpest.</li>
+<li><strong>Show the real thing.</strong> A customer who walks in or opens the door should recognize what they saw online.</li>
+<li><strong>Keep videos short.</strong> You only get 30 seconds, so a quick walk through your shop or a time-lapse of a job is plenty.</li>
+</ul>
+<p>You don't need a fancy camera. A recent phone, a bit of patience and an hour of good light will get you a solid set to start with.</p>
+
+<h2>Keep it fresh</h2>
+<p>I'd aim to add a few new photos whenever something changes: a new project, a seasonal menu, a refreshed shop. It tells customers you're open and active, and it's an easy habit to pair with your regular <a href="/blog/how-do-i-add-posts-to-my-google-business-profile/">Google Business Profile posts</a>. Use the same best photos on your website so everything matches. If you need help getting good shots in the first place, I wrote a guide to <a href="/blog/how-do-i-get-good-photos-for-my-small-business-website/">getting good photos for your business website</a>.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish. I build Canadian small businesses a custom, hand-coded website for free, and you only pay if you keep it: $9/month for the first three months, then $13/month, or $89/year, month-to-month, cancel any time. You own the code. If you'd like professional photography or video, or help with Google Business Profile setup, those are available as <a href="/add-ons/">add-ons</a>. No pressure either way. The photo tips above work with any website.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/6103862" rel="noopener" target="_blank">Google Business Profile Help: Add photos and videos</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-add-posts-to-my-google-business-profile",
     title: "How Do I Add Posts to My Google Business Profile?",
     description:
