@@ -2,6 +2,76 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-edit-my-google-business-profile",
+    title: "How Do I Edit My Google Business Profile?",
+    description:
+      "How to change your hours, phone, website, address and more on your Google Business Profile, what Google reviews first, and when you'll need to re-verify.",
+    date: "2026-12-18",
+    excerpt:
+      "Changing your details on Google is quick, but not every edit goes live instantly and a few trigger re-verification. Here's how it works and what to watch for.",
+    body: `
+<p>Sign in to the Google Account that manages your profile, search for your business name, and select <strong>Edit profile</strong>. Make your changes and save. Google reviews edits before they show publicly, and changing your business name or moving address can require you to verify again. Here's the walk-through, plus the rules I see people trip over.</p>
+
+<h2>How to edit your profile</h2>
+<p>There are two ways, and both need the Google Account linked to your profile:</p>
+<ul>
+<li><strong>On Google Search:</strong> open your Business Profile, choose Edit profile, change what you need, and save.</li>
+<li><strong>In the Google Maps app:</strong> open the Business tab, tap Edit profile, make your changes and save.</li>
+</ul>
+<p>If you haven't verified yet, start with my guide to <a href="/blog/how-do-i-verify-my-google-business-profile/">verifying your Google Business Profile</a>, because Google says your business has to be claimed and verified to appear on Search and Maps.</p>
+
+<h2>Expect a review before changes go live</h2>
+<p>Google says it reviews your changes before updating them live on your profile. So don't panic if you edit your hours and the old ones still show for a bit. Check back later rather than making the same edit five times. Google doesn't promise a fixed timeframe, so I won't either.</p>
+
+<h2>What you can change, and the rules for each</h2>
+<ul>
+<li><strong>Business name:</strong> use the name on your real signage and branding. Changing it after verification may require re-verification.</li>
+<li><strong>Categories:</strong> your first one is your primary category. Pick specific categories, not keywords. See <a href="/blog/how-do-i-choose-google-business-profile-categories/">how to choose your categories</a>.</li>
+<li><strong>Address:</strong> enter the full, accurate address. If you don't serve customers there, you can hide it (more in <a href="/blog/can-i-hide-my-home-address-on-google-business-profile/">hiding your home address</a>). Moving after verification means verifying again.</li>
+<li><strong>Service area:</strong> list the areas you serve as specifically and accurately as you can.</li>
+<li><strong>Hours:</strong> set regular hours, special holiday hours, or separate hours for specific features. I cover the holiday side in <a href="/blog/how-do-i-set-holiday-hours-on-google-business-profile/">setting holiday hours</a>.</li>
+<li><strong>Phone:</strong> you can add up to two extra numbers (mobile or landline, not fax) and hide your main number.</li>
+<li><strong>Website:</strong> enter the full URL including https://, and make sure your site isn't blocking Googlebot.</li>
+<li><strong>Social links:</strong> one link per supported platform.</li>
+<li><strong>Description:</strong> under 750 characters, no URLs or HTML, and focused on your business rather than promotions or prices. My guide to <a href="/blog/how-do-i-write-a-google-business-profile-description/">writing your description</a> goes deeper.</li>
+</ul>
+<p>Other sections, such as attributes, photos and videos, opening date, menus or services, products and Q&amp;A, appear depending on your business type and region.</p>
+
+<h2>A sensible order for a big update</h2>
+<p>If you're changing several things at once, say after a move or a rebrand, work through them in this order so nothing contradicts anything else:</p>
+<ul>
+<li>Update your website first, so the new details are live somewhere customers can check.</li>
+<li>Edit your name, address and service area on Google, then expect a re-verification request if you moved.</li>
+<li>Update your phone, hours and website link.</li>
+<li>Refresh your photos so they match the new look or location.</li>
+</ul>
+
+<h2>Check the "Collected info" section</h2>
+<p>Google also gathers details about your business from around the web. Under Edit profile there's a <strong>Collected info</strong> area where you can see each item, where it came from and when, and delete anything that's inaccurate. It's worth a look every so often, because wrong information there can end up in front of customers.</p>
+
+<h2>Things that commonly go wrong</h2>
+<ul>
+<li><strong>Stuffing keywords into the name.</strong> "Squamish Best Cheap Plumber" isn't what's on your truck or your sign. Use your real name.</li>
+<li><strong>Editing from the wrong account.</strong> If you can't see Edit profile, you're probably signed in to a different Google Account than the one that manages the listing.</li>
+<li><strong>A website link that's out of date.</strong> After a redesign or a new domain, update the link on Google too.</li>
+<li><strong>Forgetting the profile after a move.</strong> New address, new hours, new phone: update Google the same week you update your website.</li>
+<li><strong>Typing promotions into the description.</strong> Google asks you to describe your business, not advertise prices or deals. Posts are the place for those; see <a href="/blog/how-do-i-add-posts-to-my-google-business-profile/">how to add posts</a>.</li>
+</ul>
+
+<h2>Keep your website and profile matching</h2>
+<p>Customers compare what your profile says with what your website says. If your name, address, phone or hours differ between the two, it creates doubt, and doubt costs calls. My <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist</a> lists the other places worth keeping consistent, like Apple Maps, Bing and your social pages.</p>
+<p>A quick routine helps: once a quarter, open your profile, your website's contact page and your main social page side by side. Check the name, phone number, address, hours and website link. It takes ten minutes and catches most of the drift that happens over a year of small changes.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I'm Jeremy, a web designer in Squamish. I build Canadian small businesses a custom, hand-coded website for free, and Google Business Profile setup is one of the <a href="/add-ons/">add-ons</a> I offer, so your profile and website match from day one. If you keep the site it's $9/month (then $13/month after three months, or $89/year), month-to-month, cancel any time. You own the code either way.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/3039617" rel="noopener" target="_blank">Google Business Profile Help: Edit your Business Profile</a></li>
+</ul>
+`,
+  },
+  {
     slug: "what-photos-should-i-add-to-my-google-business-profile",
     title: "What Photos Should I Add to My Google Business Profile?",
     description:
