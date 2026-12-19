@@ -2,6 +2,80 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-add-services-to-my-google-business-profile",
+    title: "How Do I Add Services to My Google Business Profile?",
+    description:
+      "How to add, price and describe your services on Google Business Profile: the exact steps, what to write, what Google rejects, and how it ties to your website.",
+    date: "2026-12-19",
+    excerpt:
+      "Listing your services on Google helps people see what you do before they call. Here's how to add them, what to put in each one, and what Google rejects.",
+    body: `
+<p>Sign in to the Google Account that manages your profile, open your Business Profile, choose <strong>Edit services</strong>, tick the services that fit, and save. If yours isn't on the list, choose <strong>Add custom service</strong>. You can also add a description and a price to each one. Here's how to do it well.</p>
+
+<h2>Step by step</h2>
+<p>Google's help page gives these steps for adding services:</p>
+<ul>
+<li>Go to your Business Profile and select <strong>Edit services</strong>.</li>
+<li>Select the services you want to add, then save.</li>
+<li>To add more later, choose <strong>Add more services</strong>. If something is missing, choose <strong>Add custom service</strong>.</li>
+<li>To change one, open <strong>Edit services</strong>, pick it, add details such as a description and price, and save.</li>
+<li>To remove one, open it and select <strong>Delete service</strong>.</li>
+</ul>
+<p>Menu names can shift, so if a button looks different, follow what's on screen. You can also do all of this from the Google Maps app, the same way as <a href="/blog/how-do-i-edit-my-google-business-profile/">other profile edits</a>.</p>
+
+<h2>Is the option available to everyone?</h2>
+<p>No. Google says services are available to businesses in certain categories, such as service businesses. If you don't see Edit services, your category may be the reason. Check it against my guide to <a href="/blog/how-do-i-choose-google-business-profile-categories/">choosing your categories</a>, because the categories you pick shape which services Google suggests.</p>
+
+<h2>What to put in each service</h2>
+<p>Google lets you group services into categories and add a description and price. Here's how I'd approach it:</p>
+<ul>
+<li><strong>Use the words customers use.</strong> "Drain unclogging" beats "Residential sanitary solutions".</li>
+<li><strong>Keep descriptions short and factual.</strong> One or two sentences: what's included, who it's for, how it works.</li>
+<li><strong>Add prices only if they're stable.</strong> A starting-from price is useful, but an out-of-date one is worse than none. Google's page doesn't say which price formats are available, so use what the editor offers.</li>
+<li><strong>List everything you actually do.</strong> Customers search for the specific job, not your trade.</li>
+</ul>
+
+<h2>What Google will reject</h2>
+<p>Google says custom services that violate its policies are automatically rejected. Custom service names shouldn't include profanity, gibberish, personal information, prices or phone numbers. Put the price in the price field, not the name, and don't stuff in city names or keywords.</p>
+
+<h2>Why it's worth ten minutes</h2>
+<p>Google says services may be highlighted on your profile when local customers search for them, and in the Google Maps app customers can view them under "Services". I can't promise it moves your ranking, and Google says <a href="https://support.google.com/business/answer/7091" rel="noopener">there's no way to request or pay for a better local ranking</a>. But a profile that clearly lists what you do answers the customer's first question before they call.</p>
+
+<h2>Match your website</h2>
+<p>Your services on Google should line up with your website. If your profile lists six services and your site covers two, visitors get confused and so does Google. A good site has a section or page per main service, written in the same plain words. If you're a tradesperson, my posts on <a href="/blog/what-should-a-plumber-website-have/">what a plumber's website should have</a> and <a href="/blog/what-should-a-contractor-website-have/">what a contractor's website should have</a> show how to lay that out, and the <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist</a> covers the rest of the profile.</p>
+
+<h2>Common mistakes I see</h2>
+<p>A few things trip people up when they first fill this in:</p>
+<ul>
+<li><strong>Copying a competitor's list word for word.</strong> Your list should describe what you actually offer. If a service isn't something you'd happily book tomorrow, leave it off.</li>
+<li><strong>Writing one giant service.</strong> "Home services" tells nobody anything. Split it into the real jobs people ask you about, such as "Water heater installation" or "Hardwood floor refinishing".</li>
+<li><strong>Forgetting seasonal work.</strong> If you do snow removal in winter and lawn care in summer, add both and review the list when the season changes. My post on <a href="/blog/how-do-i-handle-google-business-profile-for-a-seasonal-business/">seasonal businesses on Google</a> covers the rest of the profile.</li>
+<li><strong>Making promises in the description.</strong> Stick to what's included and how it works. Save the sales pitch for your website, where you have room to explain.</li>
+<li><strong>Setting it and forgetting it.</strong> Prices change, services come and go. Put a reminder in your calendar to look at it every few months.</li>
+</ul>
+<p>It's also worth looking at your profile as a customer would. Search your business name on your phone, scroll to the services, and ask: would a stranger understand what I do and roughly what it involves? If not, tighten the wording.</p>
+
+<h2>A quick checklist</h2>
+<ul>
+<li>Confirm your profile is verified and your category is right.</li>
+<li>Add every main service with a plain-language name.</li>
+<li>Write a short description for each.</li>
+<li>Add prices only where you can keep them current.</li>
+<li>Match the list to your website's service pages.</li>
+<li>Review it every few months, and when you add a new service.</li>
+</ul>
+
+<h2>How I can help</h2>
+<p>I'm Jeremy, a web designer in Squamish. At FreeSite Company I build small businesses a custom, hand-coded website for free, and it's $9/month if you keep it, month-to-month, cancel any time. I can also set up your Google Business Profile as an add-on (see <a href="/add-ons/">add-ons</a>). No pressure, though: the steps above are free to do yourself.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/9455399" rel="noopener">Google Business Profile Help: Manage your services on your Business Profile</a></li>
+<li><a href="https://support.google.com/business/answer/7091" rel="noopener">Google Business Profile Help: Tips to improve your local ranking on Google</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-edit-my-google-business-profile",
     title: "How Do I Edit My Google Business Profile?",
     description:
