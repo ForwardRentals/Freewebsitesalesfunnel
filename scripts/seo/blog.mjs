@@ -2,6 +2,70 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "why-does-chrome-say-my-website-is-not-secure",
+    title: "Why Does Chrome Say My Website Is \"Not Secure\"?",
+    description:
+      "Chrome warns people before they open sites without HTTPS. Here's what the \"Not secure\" message means, how to check your site, and how to fix it.",
+    date: "2026-12-20",
+    excerpt:
+      "If Chrome calls your website \"not secure\", your site isn't using HTTPS. Here's how to check, what to ask your web provider, and why it matters for customers.",
+    body: `
+<p>Chrome says your website is "not secure" because it loads over plain HTTP instead of HTTPS, which means it has no valid security certificate. The fix is to switch the site to HTTPS, and for most small businesses that's a setting your host or web designer can turn on, not a rebuild. It matters because, as of late 2026, Chrome can stop people with a warning before they reach an HTTP site.</p>
+
+<h2>What "not secure" actually means</h2>
+<p>HTTPS encrypts the connection between a visitor's browser and your website. Plain HTTP doesn't. If your contact form, booking page or quote request travels over HTTP, anyone sitting between the visitor and your site (on public Wi-Fi, say) could potentially read what's sent.</p>
+<p>Google's Chrome help page explains that with its "Always use secure connections" setting on, Chrome can prompt you before you connect to an insecure site, and shows a "Connection is not secure" warning if a site doesn't support HTTPS. It also says that only the site owner can fix this status, by moving the site to HTTPS. A visitor can't do it for you.</p>
+
+<h2>Is the warning new?</h2>
+<p>The older "Not secure" label in the address bar has been around for years. What's changed is the timing. Android Authority reported in October 2026 that Chrome turned "Always Use Secure Connections" on by default for all users, so Chrome now warns before opening an HTTP site rather than after. According to that report, you can go back or continue, Chrome asks the first time you visit an HTTP site, and it asks again only if you've stayed away for at least two weeks.</p>
+<p>That means a new customer who finds you on Google may see a warning screen before they ever see your logo. Many people will go back and click the next result. Returning customers are less likely to hit it, but new enquiries are exactly the ones you want.</p>
+
+<h2>How to check your own website</h2>
+<ul>
+<li>Open your site in Chrome and look at the address bar. If it says "Not secure" or shows a warning icon, you have a problem.</li>
+<li>Type your address starting with <code>http://</code> (not https). Does it jump to <code>https://</code> automatically? It should.</li>
+<li>Click through a few pages, especially the ones with forms. Sometimes the home page is fine but an old image or script still loads over HTTP, which can trigger a warning on that page.</li>
+<li>Check your domain with and without <code>www</code>. Both should end up at the same secure address.</li>
+</ul>
+
+<h2>Why it happens</h2>
+<ul>
+<li><strong>No certificate was ever installed.</strong> Older sites, or sites set up by a friend years ago, are the usual culprits.</li>
+<li><strong>The certificate expired.</strong> Certificates have an end date. If renewal isn't automatic and nobody remembered, the site flips to a warning overnight.</li>
+<li><strong>Mixed content.</strong> The page is on HTTPS, but some images or scripts still point to <code>http://</code> addresses.</li>
+<li><strong>A domain mismatch.</strong> The certificate covers one version of your domain (say, without www) but not the other.</li>
+</ul>
+
+<h2>How to fix it</h2>
+<p>Start by asking whoever hosts your site: "Is HTTPS turned on, and does the certificate renew automatically?" Many hosts offer this at no extra charge. Let's Encrypt, a nonprofit certificate authority, issues free certificates that most major hosts use behind the scenes.</p>
+<p>Then work through this short list:</p>
+<ul>
+<li>Install or enable the certificate for both versions of your domain.</li>
+<li>Set up a permanent redirect so every HTTP address goes to its HTTPS version.</li>
+<li>Update any links, images and embeds that still use <code>http://</code>.</li>
+<li>Update your address in your <a href="/blog/how-do-i-edit-my-google-business-profile/">Google Business Profile</a> and any social profiles so they point to the https version.</li>
+<li>If you use Google Search Console, add the https version of your site. My guide to <a href="/blog/how-do-i-set-up-google-search-console-for-my-small-business-website/">setting up Search Console</a> walks through it.</li>
+</ul>
+<p>One caution I'd raise: a redirect from HTTP to HTTPS is good practice, but it can't promise a visitor never sees a warning, since the first request may still go over HTTP. That's one more reason to make sure your domain setup is clean and everything lives on HTTPS.</p>
+
+<h2>Does HTTPS help with Google rankings?</h2>
+<p>I won't promise a ranking boost, because I haven't got a verified figure for one and it's not the reason to do it. The real reasons are simpler: visitors aren't scared off, and any information they send you is protected. Both help you get more enquiries from the traffic you already have.</p>
+
+<h2>Where your domain and host fit in</h2>
+<p>Your certificate is tied to your domain name and the place your site is hosted. If those are spread across different companies, renewals are easier to miss. Keeping domain and hosting together makes it simpler. If you're not sure how the pieces fit, read my explainer on the <a href="/blog/whats-the-difference-between-a-domain-name-and-web-hosting/">difference between a domain and hosting</a>, or search for a name on the <a href="/domains">domain search</a>.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>The sites I build are served over HTTPS. If your current site is showing a warning, or you're not sure who looks after it, I'm happy to take a look and tell you what's going on. The website itself is free to build and you own the code. Hosting is $9/month for the first three months, then $13/month, or $89/year, month-to-month and cancel any time. You can see the details on the <a href="/plans">plans page</a>, no pressure.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/chrome/answer/95617">Google Chrome Help: Check if a site's connection is secure</a></li>
+<li><a href="https://www.androidauthority.com/google-chrome-https-security-warnings-default-3725570/">Android Authority: Google Chrome now warns users before opening HTTP websites (October 21, 2026)</a></li>
+<li><a href="https://letsencrypt.org/">Let's Encrypt</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-add-services-to-my-google-business-profile",
     title: "How Do I Add Services to My Google Business Profile?",
     description:
