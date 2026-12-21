@@ -2,6 +2,75 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "my-google-business-profile-was-suspended-what-do-i-do",
+    title: "My Google Business Profile Was Suspended: What Now?",
+    description:
+      "A suspended Google Business Profile can be appealed once. Here's how to check the guidelines, gather matching documents and submit a clean appeal.",
+    date: "2026-12-21",
+    excerpt:
+      "If Google suspended your Business Profile, don't make a new one. Fix what broke the guidelines, gather matching documents and appeal once, carefully.",
+    body: `
+<p>If your Google Business Profile has been suspended, the way back is an appeal: fix anything that breaks Google's guidelines, then submit the appeal with evidence that your business name and address are real. Google says an appeal can only be submitted once, so it's worth getting it right the first time. And please don't create a new profile for the same business, which Google specifically warns against.</p>
+<p>I'm not Google and I can't see inside your account, so I can't promise an outcome or a timeline. What I can do is walk you through what Google's own help pages say.</p>
+
+<h2>Step 1: Work out why it happened</h2>
+<p>Google's help page says it may suspend or disable profiles that don't follow its guidelines. Before you appeal, read the guidelines with your profile open beside them. Common trouble spots, according to Google's guidelines:</p>
+<ul>
+<li><strong>Extra words in the business name.</strong> Taglines, hours, phone numbers, URLs, service descriptions or "near" a landmark don't belong in the name. Google says unnecessary information in the name can result in suspension. Your name should match what's on your signage, stationery and website.</li>
+<li><strong>A P.O. box or mailbox address.</strong> Google says P.O. boxes and remote mailboxes aren't acceptable, and virtual offices aren't eligible.</li>
+<li><strong>A shown address with no signage.</strong> Businesses that show their address should keep permanent signage with the business name at that location.</li>
+<li><strong>A description with links or promotions.</strong> Descriptions can't include links of any kind or promotional pricing.</li>
+<li><strong>Duplicates.</strong> Each business should have only one profile.</li>
+</ul>
+<p>If you work from home or travel to customers, Google generally expects you to hide your address and set a service area. I cover that in <a href="/blog/can-i-hide-my-home-address-on-google-business-profile/">Can I Hide My Home Address on Google Business Profile?</a></p>
+
+<h2>Step 2: Check your Google Account first</h2>
+<p>Google says that if your Google Account is restricted, the profiles you manage are suspended too. In that case you appeal the account restriction first, on the restrictions page in your Google Account. Once it's lifted, you appeal the profile.</p>
+
+<h2>Step 3: Gather documents that match</h2>
+<p>Google lists these as accepted evidence:</p>
+<ul>
+<li>Official business registration</li>
+<li>A business licence</li>
+<li>Tax certificates</li>
+<li>A utility bill (electricity, phone, water or internet)</li>
+</ul>
+<p>The key detail: the business name and address on every document must match what's on your profile. If your licence says one thing and your profile says another, fix the mismatch before you submit. I'd also check that the same name, address and phone number appear on your website, since it all backs up the same story. My <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC businesses</a> covers that kind of consistency.</p>
+
+<h2>Step 4: Submit the appeal</h2>
+<p>Per Google's instructions:</p>
+<ul>
+<li>Sign in to the Google Account linked to the profile.</li>
+<li>Open the appeals tool, then select the profile and the decision you're appealing. It shows the decision date, the reason, the policy involved and whether the decision can be appealed.</li>
+<li>Upload your evidence and explain, plainly, why the profile should be reinstated.</li>
+<li>Tick the confirmation box and select Submit appeal.</li>
+</ul>
+<p>Google emails you the decision. The statuses you may see are Submitted, Approved, Not Approved, Can't be appealed, or Eligible for appeal. Google's page doesn't say how long a review takes, so I won't guess.</p>
+
+<h2>What not to do</h2>
+<ul>
+<li>Don't open a new profile for the same business while you wait.</li>
+<li>Don't submit before everything is attached. The confirmation box says your evidence is complete.</li>
+<li>Don't send documents where the name or address doesn't match the profile.</li>
+</ul>
+
+<h2>If the appeal is denied</h2>
+<p>Google says you may be able to request an additional review, as long as you submit new evidence that wasn't in the original appeal. If the profile is reinstated but something still looks wrong, contact Google Business Profile Help.</p>
+
+<h2>Keep your details consistent</h2>
+<p>A suspension is a good reason to tidy up the basics: one business name, one real address (or a service area), and the same details everywhere. Once you're back, my guide to <a href="/blog/how-do-i-verify-my-google-business-profile/">verifying your Google Business Profile</a> is a useful refresher.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build custom websites for Canadian small businesses for free. You pay $9/month for the first 3 months, then $13/month, or $89/year, month-to-month, and you can cancel any time. If you'd like your website and business details to match cleanly, with a Google Business Profile set up properly, I'm happy to help. See the <a href="/add-ons/">add-ons</a> for details.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/4569145" rel="noopener" target="_blank">Google Business Profile Help: Fix a suspended Business Profile</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business</a></li>
+</ul>
+`,
+  },
+  {
     slug: "why-does-chrome-say-my-website-is-not-secure",
     title: "Why Does Chrome Say My Website Is \"Not Secure\"?",
     description:
