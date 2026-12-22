@@ -2,6 +2,70 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-long-does-it-take-for-a-new-website-to-show-up-on-google",
+    title: "How Long Until a New Website Shows Up on Google?",
+    description:
+      "A new website can be found by Google in days, but ranking takes longer. Here's what Google says about timing, how to check you're indexed and how to help.",
+    date: "2026-12-22",
+    excerpt:
+      "Google can index a new site in a day or so, or take weeks. Here's what Google itself says about timing, and what you can do to help it along.",
+    body: `
+<p>Google can sometimes add a brand new website to its index within a day or so, but it can also take weeks, and nobody outside Google can promise a date. Google's own documentation says indexing "typically takes only a day or so, but can take much longer in some cases." Showing up at all and ranking well for the searches you care about are two different things, and the second one takes longer.</p>
+<p>I build websites for small businesses, so this is the question I hear right after launch: "It's live. Why can't I find it?" Here's what's normal, and what you can do.</p>
+
+<h2>Being indexed isn't the same as ranking</h2>
+<p>There are three stages, and it helps to keep them apart:</p>
+<ul>
+<li><strong>Discovered:</strong> Google finds out your site exists, usually by following links from pages it already knows about.</li>
+<li><strong>Indexed:</strong> Google adds your pages to its index so they can appear in results.</li>
+<li><strong>Ranking:</strong> Your pages show up for particular searches, in a particular position.</li>
+</ul>
+<p>Google's SEO starter guide says that most sites are found automatically, and that crawlers "explore the web constantly." It also says changes can take effect in "a few hours" or "several months," and suggests waiting a few weeks before judging whether something worked. So if your site isn't ranking on day three, that's not a sign anything is broken.</p>
+
+<h2>How to check whether Google has found your site</h2>
+<p>Google's guide suggests a simple test: search for <strong>site:yourdomain.ca</strong> (with your real domain, no spaces). If pages from your site appear, they're in the index. If nothing shows up, you're not indexed yet, or something is blocking it.</p>
+<p>A more reliable way is Google Search Console, which is free. Its URL Inspection tool tells you whether a specific page is on Google. I wrote a step-by-step on <a href="/blog/how-do-i-set-up-google-search-console-for-my-small-business-website/">setting up Search Console for your website</a>.</p>
+
+<h2>What you can do to speed things up</h2>
+<ul>
+<li><strong>Submit a sitemap.</strong> Google says a sitemap is optional, but it's a major way Google finds pages and is especially useful after a site launch. Many sites generate one automatically.</li>
+<li><strong>Request indexing for your key pages.</strong> In Search Console, the URL Inspection tool lets you request indexing for individual URLs. Google notes that a request doesn't guarantee a page will appear, and there's a daily limit.</li>
+<li><strong>Don't spam the button.</strong> Google says requesting a recrawl multiple times for the same URL won't get it crawled any faster. It describes crawling as taking "anywhere from a few days to a few weeks."</li>
+<li><strong>Get linked from somewhere real.</strong> Because Google mostly finds pages through links, add your website address to your Google Business Profile, your social accounts and any local directories you belong to.</li>
+</ul>
+
+<h2>Common reasons a site isn't showing up</h2>
+<ul>
+<li><strong>It's still early.</strong> The most common reason. Give it a couple of weeks before worrying.</li>
+<li><strong>It's blocked from search.</strong> A "noindex" setting is often left on while a site is being built. Google's documentation says a robots.txt file isn't a way to keep pages out of Google, and that noindex or password protection is the right tool, so check which one your site uses and make sure none of it was left on by mistake.</li>
+<li><strong>You've searched for the wrong thing.</strong> Searching your business name is the easy test. Searching "plumber near me" is a ranking question, not an indexing one.</li>
+<li><strong>The content is thin.</strong> A single page with a phone number gives Google very little to work with. Separate pages for each service and area you cover give it more to understand.</li>
+</ul>
+<p>If your site is indexed but your business doesn't appear on the map, that's usually a Google Business Profile issue rather than a website one. My post <a href="/blog/why-isnt-my-business-showing-up-on-google/">Why Isn't My Business Showing Up on Google?</a> covers that side.</p>
+
+<h2>What to do while you wait</h2>
+<p>Use the time to build the things that help you rank later, and that help real people right away:</p>
+<ul>
+<li>Make sure your name, address and phone number match everywhere they appear.</li>
+<li>Write clear pages for each service, with the towns you serve.</li>
+<li>Ask happy customers for Google reviews.</li>
+<li>Keep your Google Business Profile up to date.</li>
+</ul>
+<p>The <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist for BC businesses</a> is a good place to start. Local SEO is a slow, steady job, not a switch, and anyone who guarantees a number-one ranking by next week is promising something they can't control.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>When I build a site, I set it up so Google can find it, and I'm happy to help you get Search Console connected after launch. The website is free to build and you own the code. Hosting is $9/month for the first three months, then $13/month, or $89/year, month-to-month and cancel any time. You can see the details on the <a href="/plans">plans page</a>, and there's no pressure if you just want to ask a question.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">Google Search Central: SEO Starter Guide</a></li>
+<li><a href="https://support.google.com/webmasters/answer/9012289">Google Search Console Help: URL Inspection tool</a></li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl">Google Search Central: Ask Google to recrawl your URLs</a></li>
+<li><a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro">Google Search Central: Robots.txt introduction and guide</a></li>
+</ul>
+`,
+  },
+  {
     slug: "my-google-business-profile-was-suspended-what-do-i-do",
     title: "My Google Business Profile Was Suspended: What Now?",
     description:
