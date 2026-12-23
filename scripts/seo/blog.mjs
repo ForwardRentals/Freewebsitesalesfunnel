@@ -2,6 +2,71 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "do-i-need-my-tsbc-licence-number-on-my-contractor-website-bc",
+    title: "Do I Need My TSBC Licence Number on My Website?",
+    description:
+      "BC electrical, gas and refrigeration contractors must show their Technical Safety BC licence number in advertising. Here's what that means for your website.",
+    date: "2026-12-23",
+    excerpt:
+      "If you're a licensed electrical or gas contractor in BC, Technical Safety BC requires your licence number in your digital and print advertising. Here's how to handle it on your website.",
+    body: `
+<p>If you're a licensed electrical, gas, elevating device, or boiler, pressure vessel and refrigeration contractor in BC, yes: Technical Safety BC (TSBC) says the Safety Standards General Regulation requires you to include your TSBC licence number in "all digital and print advertising." A website is digital advertising, so the safe move is to put your number on it where visitors can see it.</p>
+<p>I'm Jeremy, a web designer in Squamish, and I build sites for trades businesses. This comes up often enough that it's worth laying out plainly. I'm not a lawyer or a regulator, so use this as a practical guide and read TSBC's own page (linked at the bottom) for the rules that apply to you.</p>
+
+<h2>Who this applies to</h2>
+<p>According to TSBC's advertising guidelines, the requirement covers licensed contractors in four areas:</p>
+<ul>
+<li>Electrical</li>
+<li>Gas</li>
+<li>Elevating devices</li>
+<li>Boilers, pressure vessels and refrigeration</li>
+</ul>
+<p>If you're an electrician, gas fitter or refrigeration contractor working under your own TSBC contractor licence, that's you. Other trades, plumbing for example, are regulated differently, so check with your own regulator or municipality rather than assuming the same rule applies.</p>
+
+<h2>What the number looks like</h2>
+<p>TSBC shows the format as <strong>TSBC LXX1234567</strong> or <strong>LIC-1234567</strong>. Copy it exactly as it appears on your licence, and double-check it. A typo on a licence number defeats the purpose.</p>
+
+<h2>Where to put it on your website</h2>
+<p>TSBC's page points to its Advertising Guidelines document for placement details, so read that before you finalize anything. In practice, I'd make it easy to find and hard to miss:</p>
+<ul>
+<li><strong>In the footer of every page.</strong> It's there on every page without cluttering your layout.</li>
+<li><strong>On your contact and services pages.</strong> That's where people decide whether to call.</li>
+<li><strong>Beside your phone number on the home page.</strong> Visitors who came to check you out will see it right away.</li>
+<li><strong>On your Google Business Profile and social media pages.</strong> TSBC's rule is about advertising generally, not only your website. Your profile description and your Facebook or Instagram "About" sections are worth checking too. My post on <a href="/blog/how-do-i-write-a-google-business-profile-description/">writing a Google Business Profile description</a> can help with the wording.</li>
+</ul>
+<p>Make it readable as ordinary text, not just a picture. Text is easier for visitors on small screens to read, and for search engines and screen readers to pick up.</p>
+
+<h2>The optional TSBC badge</h2>
+<p>TSBC offers contractors a digital badge in six styles. If you use one, it has to be accompanied by your licence number, and TSBC lets you use only its three colour schemes: black logo on white, white logo on black, or white logo on blue. You can resize it but not alter, cover or obstruct the logo. TSBC also says the badge may be used only with a valid, active licence, and must be removed immediately if the licence expires, is suspended or is cancelled. So if you add the badge, put "remove badge if licence lapses" on your own checklist.</p>
+
+<h2>Why it's good for business too</h2>
+<p>Letting someone into their home or business is a big ask. TSBC says including the number helps it investigate and enforce against unlicensed workers, and it offers a Find a Licensed Contractor tool where the public can look up contractors licensed in BC and see any enforcement action on their record since 2022. A visible number tells customers you're confident they can check. It also sets you apart from unlicensed operators, which is a real advantage when you're competing on price.</p>
+
+<h2>What if I'm not sure which rules apply to me?</h2>
+<p>Start with TSBC's advertising guidelines page, then contact TSBC directly if your situation is unclear. That's especially worth doing if you work across several trades, subcontract under someone else's licence, or run more than one business name. Each business or brand that advertises regulated services may need its own correct details, so it's better to ask before you publish than to rewrite a site afterwards.</p>
+<p>One habit I'd suggest either way: keep a single note with your licence number, its exact format and your renewal date, so whoever updates your website, truck lettering or flyers uses the same details every time.</p>
+
+<h2>A quick checklist for your site</h2>
+<ul>
+<li>Licence number in the footer of every page</li>
+<li>Licence number near the phone number or quote button on the home page</li>
+<li>Licence number on your Google Business Profile and social accounts</li>
+<li>Number typed exactly as TSBC issued it</li>
+<li>Badge (if used) unaltered and removed if your licence lapses</li>
+<li>A reminder to update the site whenever your licence details change</li>
+</ul>
+<p>For the rest of what a trades site needs, such as tap-to-call, service pages and service areas, see <a href="/blog/what-should-a-plumber-website-have/">What Should a Plumber's Website Have?</a> (the checklist applies to electricians and HVAC too) and <a href="/blog/what-should-a-contractor-website-have/">What Should a Contractor's Website Have?</a></p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build custom, hand-coded websites for Canadian small businesses for free. If you keep it, it's $9/month for the first three months and $13/month after that (or $89/year), month-to-month, cancel any time, and you own the code. For a <a href="/free-website-for-trades/">trades business</a> I'd put your licence number in the footer from day one, and I can update it whenever your details change. Online booking, a CRM and Google Business Profile setup are available as <a href="/add-ons/">add-ons</a>. No pressure either way.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.technicalsafetybc.ca/regulatory-resources/codes-standards-regulations/advertising-guidelines" rel="noopener" target="_blank">Technical Safety BC: Advertising Guidelines</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-long-does-it-take-for-a-new-website-to-show-up-on-google",
     title: "How Long Until a New Website Shows Up on Google?",
     description:
