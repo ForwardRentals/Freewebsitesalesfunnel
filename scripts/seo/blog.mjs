@@ -2,6 +2,76 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-see-how-many-people-found-my-business-on-google",
+    title: "How Do I See How Many People Found My Business on Google?",
+    description:
+      "Google Business Profile has a free Performance page showing searches, views, calls, directions and website clicks. Here's where to find it and how to read it.",
+    date: "2026-12-24",
+    excerpt:
+      "Your Google Business Profile has a free Performance page that shows how people found you and what they did next. Here's where to find it and what the numbers do and don't tell you.",
+    body: `
+<p>You can see it for free in your Google Business Profile: open your profile, click <strong>Performance</strong>, pick a date range and click <strong>Apply</strong>. You'll see how many people viewed your profile, which search terms found you, and how many tapped to call, get directions or visit your website. You need a verified profile to see any of it.</p>
+<p>I'm Jeremy, a web designer in Squamish. Business owners often tell me they have no idea whether their online presence is doing anything. This page is the quickest way to find out, and it's already sitting in your account.</p>
+
+<h2>Where to find Performance</h2>
+<p>According to Google's help page, here's the route:</p>
+<ul>
+<li><strong>On a computer:</strong> search for your business name (or "my business") while signed in to the Google account that manages the profile, click <strong>Performance</strong>, choose a time period at the top, then click <strong>Apply</strong>.</li>
+<li><strong>On your phone:</strong> open the Google Maps app, tap <strong>Business</strong> at the bottom right, tap <strong>See more</strong> next to "Performance", choose a time period and tap <strong>Apply</strong>.</li>
+</ul>
+<p>If you don't see it, your profile probably isn't verified yet. My guide on <a href="/blog/how-do-i-verify-my-google-business-profile/">verifying your Google Business Profile</a> walks through that. Google also says only the metrics that apply to your business appear, so your screen may differ from a friend's.</p>
+
+<h2>What each number means</h2>
+<p>Google lists these metrics. Which ones you see depends on your business:</p>
+<ul>
+<li><strong>Views:</strong> how many times your profile was viewed on Search and Maps. Google says a person is counted once a day, so this counts unique visitors per day rather than every refresh.</li>
+<li><strong>Searches:</strong> the search terms people used to find your business.</li>
+<li><strong>Calls:</strong> taps on the call button. Google notes you need a phone number on your profile for this to work.</li>
+<li><strong>Directions:</strong> requests for directions to your location.</li>
+<li><strong>Website clicks:</strong> taps on your website link.</li>
+<li><strong>Messages:</strong> separate message conversations started from your profile.</li>
+<li><strong>Bookings:</strong> completed bookings, which require a booking provider.</li>
+<li><strong>Menus, products and offers:</strong> views and clicks on those items, if you've added them.</li>
+</ul>
+
+<h2>The search terms report</h2>
+<p>This one is the most useful for planning. It shows the words people typed or spoke before finding you. If you're a plumber and the top terms are about hot water tanks, that tells you what people actually want from you, and it's worth making sure your services and website mention it. If terms you expected aren't there, your profile may need better <a href="/blog/how-do-i-choose-google-business-profile-categories/">categories</a> or a fuller <a href="/blog/how-do-i-add-services-to-my-google-business-profile/">services list</a>.</p>
+<p>Google says the searches metric is updated at the start of each month and can take up to 5 days to appear, so don't panic if last month's terms aren't there on the 1st. It also says you can't directly manage these queries. The way to show up for more of them is to improve your local ranking.</p>
+
+<h2>What the numbers can't tell you</h2>
+<p>These figures are a guide, not a complete count. A few honest limits:</p>
+<ul>
+<li><strong>Calls are taps, not conversations.</strong> Google notes that calls dialled manually, or ended before connecting, can make the performance page differ from the calls you actually received.</li>
+<li><strong>Counts can be lower than your notifications.</strong> Because a person is counted once a day, the Performance page may show fewer than you'd expect.</li>
+<li><strong>Paid and unpaid are mixed.</strong> Google says the data includes both organic results and Google Ads, so if you've run ads, the totals include them.</li>
+<li><strong>Directions are filtered.</strong> Google says it changed the directions count to filter out multiple taps, cancellations and spam.</li>
+<li><strong>Not everything is on your profile.</strong> People who find you by typing your website address or from a friend's text never appear here.</li>
+</ul>
+<p>Use the page to spot direction and trends, not to settle exact numbers.</p>
+
+<h2>A simple monthly habit</h2>
+<p>You don't need a spreadsheet. Once a month, set the date range to the last month and jot down four things: views, calls, website clicks and directions. After a few months you can see whether changes are working. For example:</p>
+<ul>
+<li>Added photos? Check whether views and directions went up. (See <a href="/blog/what-photos-should-i-add-to-my-google-business-profile/">what photos to add</a>.)</li>
+<li>Asked for reviews? Watch calls and website clicks. (More in <a href="/blog/how-do-i-get-more-google-reviews-for-my-small-business/">getting more Google reviews</a>.)</li>
+<li>Lots of views but few clicks? Your profile may be missing a clear description, hours or services.</li>
+<li>Lots of website clicks but few enquiries? The problem is probably on the website, such as a slow page or a hard-to-find contact button.</li>
+</ul>
+<p>Seasonal swings are normal, especially in a tourism town. Compare the same month year over year when you can, not just last month against this month.</p>
+
+<h2>Tracking what happens after the click</h2>
+<p>The Performance page stops at your profile. To know what visitors do once they land on your website, you'd look at your website's own analytics or at where enquiries come from. If you take bookings or enquiries through your site, a built-in <a href="/website-with-crm">CRM</a> lets you see each lead and where it came from, so you aren't guessing.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you'd like a hand with any of this, I build custom, hand-coded websites for Canadian small businesses for free. You pay $9/month for the first 3 months, then $13/month, or $89/year, month-to-month, and you can cancel any time. I can also set up your Google Business Profile as an add-on, and you can see what else is available on the <a href="/add-ons/">add-ons page</a>. No pressure either way. The Performance page is free and worth a look today.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/9918094" rel="noopener" target="_blank">Google Business Profile Help: Understand your Business Profile performance and insights</a> (checked December 2026)</li>
+</ul>
+`,
+  },
+  {
     slug: "do-i-need-my-tsbc-licence-number-on-my-contractor-website-bc",
     title: "Do I Need My TSBC Licence Number on My Website?",
     description:
