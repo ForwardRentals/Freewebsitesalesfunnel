@@ -2,6 +2,79 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "someone-else-owns-my-google-business-profile-how-do-i-claim-it",
+    title: "Someone Else Owns My Google Business Profile: How Do I Claim It?",
+    description:
+      "Your business is on Google but someone else manages the profile. Here's how to request ownership, what the 3-day wait means and what to do if denied.",
+    date: "2026-12-25",
+    excerpt:
+      "If Google says someone else may manage your Business Profile, you can request access. Here's the process, the 3-day wait, and what to do if the request is denied.",
+    body: `
+<p>Search for your business on Google's profile sign-up page, pick it from the list, and if it says "Someone else may manage this Business Profile", choose <strong>Request Access</strong> and fill out the form. Google emails the current owner, who has 3 days to respond. If they say yes, you're in. If they ignore it, you may be able to claim the profile yourself.</p>
+<p>I'm Jeremy, a web designer in Squamish. This comes up more than you'd think: a former employee, an old web designer or a well-meaning nephew set the profile up years ago and nobody remembers which email they used. Here's how to take it back.</p>
+
+<h2>Step 1: Find out whether it's really owned</h2>
+<p>Before requesting anything, check the obvious places:</p>
+<ul>
+<li>Search your business name while signed in to every Google account you've ever used, including old work emails.</li>
+<li>Ask staff, family and past web designers if they ever created the profile.</li>
+<li>Look for a "Manage this profile" option on the listing itself.</li>
+</ul>
+<p>If you do find it under your own account, you're done, and you can go straight to <a href="/blog/how-do-i-edit-my-google-business-profile/">editing your profile</a>. If the profile was never claimed, you don't need ownership: you just need to verify it, and <a href="/blog/how-do-i-verify-my-google-business-profile/">here's how</a>.</p>
+
+<h2>Step 2: Request access</h2>
+<p>This is Google's process for a storefront or hybrid business (one with a customer-facing location):</p>
+<ul>
+<li>Go to <strong>business.google.com/add</strong>.</li>
+<li>Enter your business name and address.</li>
+<li>Choose your business from the list. If it's already managed, you'll see the "Someone else may manage this Business Profile" message.</li>
+<li>Select <strong>Request Access</strong> (only if you're authorized to manage the business).</li>
+<li>Fill out the form and select <strong>Submit</strong>.</li>
+</ul>
+<p>You'll get a confirmation email, and you can check the status by signing in to your Business Profile or using the link in that email.</p>
+
+<h2>What happens during the 3 days</h2>
+<p>Google notifies the current owner by email, and they have <strong>3 days</strong> to respond. There are three possible outcomes:</p>
+<ul>
+<li><strong>Approved:</strong> you get an approval email and can manage the profile.</li>
+<li><strong>Denied:</strong> you get a rejection email. You can still suggest an edit to the profile, or appeal the decision.</li>
+<li><strong>No response:</strong> you may be able to claim it. Open the confirmation email, select <strong>View request</strong>, then <strong>Verify</strong>, and follow the steps on screen. Google notes the claim option isn't always available.</li>
+</ul>
+
+<h2>If you're a service-area business</h2>
+<p>If you travel to customers and don't have a public storefront, Google's process is different: you contact Google's Business Profile support instead. Google says to enter "Transfer ownership of listing" in the help field and pick the same phrase as the issue description. If you're hiding a home address, my post on <a href="/blog/can-i-hide-my-home-address-on-google-business-profile/">hiding your address on Google</a> explains how service-area profiles work.</p>
+
+<h2>Mistakes to avoid</h2>
+<ul>
+<li><strong>Don't create a second profile to get around it.</strong> Duplicates split your reviews and photos, and they can cause trouble later. Claim the original.</li>
+<li><strong>Don't wait.</strong> The profile is the first thing many people see, and if details like hours or your phone number are wrong, you can't fix them without access.</li>
+<li><strong>Use an email you'll keep.</strong> Make the owner a business email you control, not a personal address that belongs to an employee or contractor. Add other people as managers rather than sharing a password.</li>
+<li><strong>Keep a record.</strong> Note the date of your request and save the confirmation email in case you need to appeal.</li>
+</ul>
+
+<h2>What to do once you have it</h2>
+<p>Take a few minutes to check that everything on the profile is right:</p>
+<ul>
+<li>Business name, address, phone and website link</li>
+<li>Regular hours and <a href="/blog/how-do-i-set-holiday-hours-on-google-business-profile/">holiday hours</a></li>
+<li>Categories and services</li>
+<li>Photos that actually look like your business today</li>
+</ul>
+<p>Old profiles often still list a previous phone number or a website that no longer exists, and that's costing you calls.</p>
+
+<h2>If it's not working</h2>
+<p>If the owner is gone, the request keeps getting denied or you can't see a claim option, Google's Business Profile support is the next step, and you can appeal a denial. It can take patience, so keep your confirmation emails handy. I can't speed up Google's decisions, but I'm happy to point you in the right direction.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build Canadian small businesses a custom, hand-coded website for free, and you only pay $9/month if you decide to keep it (month-to-month, cancel any time). Once your Google profile is in your hands, linking it to a fast site that matches is a good next step. If you're not sure where your profile stands, <a href="/#apply">tell me about your business</a> and I'll have a look.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/4566671" rel="noopener" target="_blank">Google Business Profile Help: Request ownership of a Business Profile</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-see-how-many-people-found-my-business-on-google",
     title: "How Do I See How Many People Found My Business on Google?",
     description:
