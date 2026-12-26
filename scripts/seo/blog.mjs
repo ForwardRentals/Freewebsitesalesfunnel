@@ -2,6 +2,71 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "my-google-business-site-stopped-working-what-do-i-do",
+    title: "My Google Business Website Stopped Working: What Now?",
+    description:
+      "Google's free business.site websites were shut down in 2024. If yours now shows 'page not found', here's what happened and how to replace it properly.",
+    date: "2026-12-26",
+    excerpt:
+      "Google switched off the free websites built from Business Profiles in 2024. Here's what happened, what to check, and how to replace yours with a site you own.",
+    body: `
+<p>If the free website you made through your Google Business Profile (the kind ending in <strong>business.site</strong>) now shows "page not found", it isn't broken and it isn't coming back. Google discontinued those websites in 2024. The fix is to build a new website on a domain you own, then point your Google profile at it.</p>
+<p>I'm Jeremy, a web designer in Squamish. I still meet owners who set one of these up years ago, forgot about it, and only noticed when a customer said the link was dead. Here's what happened and how to sort it out.</p>
+
+<h2>What Google actually did</h2>
+<p>Google's help page says that as of March 5, 2024, websites made with Google Business Profiles are no longer available. For a few months, the old addresses redirected visitors to the business's profile on Google Maps. Google said that redirect would only last until June 10, 2024. After that, anyone visiting the old address gets a "Page not found" error.</p>
+<p>So if your old link has been dead for a while, that's why. Nothing you did caused it, and there's nothing to log in and "turn back on".</p>
+
+<h2>Step 1: Find everywhere the old link lives</h2>
+<p>The dead address is probably still sitting in places you've forgotten. Check:</p>
+<ul>
+<li>The website field on your Google Business Profile.</li>
+<li>Your Facebook and Instagram bios.</li>
+<li>Email signatures, invoices and quotes.</li>
+<li>Business cards, flyers, truck lettering and signs.</li>
+<li>Directory listings such as <a href="/blog/how-do-i-add-my-business-to-apple-maps-and-bing/">Apple Maps and Bing</a>.</li>
+</ul>
+<p>Make a short list. You'll update each one once the new site is live.</p>
+
+<h2>Step 2: Decide what the replacement needs to do</h2>
+<p>The old business.site pages were quick one-page sites built from your profile information. A replacement can do a lot more. Most small businesses should plan for:</p>
+<ul>
+<li>A clear home page that says what you do and where.</li>
+<li>A page for each main service, with the town names you serve.</li>
+<li>Real photos of your work or your shop.</li>
+<li>Your phone number, hours and a contact or quote form.</li>
+<li>Your own domain, such as <em>yourbusiness.ca</em>, and ideally an email address to match.</li>
+</ul>
+<p>If you aren't sure what to include, <a href="/blog/what-pages-does-a-small-business-website-need/">what pages a small business website needs</a> walks through it.</p>
+
+<h2>Step 3: Get a domain you own</h2>
+<p>This is the part the old setup never gave you. A website on your own domain means the address is yours, and no platform decision can take it away. Search for a name at <a href="/domains">our domain search</a>, and if you're torn on the ending, see <a href="/blog/should-i-get-a-dot-ca-or-dot-com-domain-for-my-canadian-business/">.ca or .com for a Canadian business</a>. If you ever had a domain pointing at the old site, check it with whoever registered it, since it may still be yours to reuse.</p>
+
+<h2>Step 4: Update your Google Business Profile</h2>
+<p>Once the new site is live, replace the dead link in your profile's website field. The steps for changing profile details are in <a href="/blog/how-do-i-edit-my-google-business-profile/">how to edit your Google Business Profile</a>. Edits can take a little while to appear, so check back after a day or two.</p>
+<p>Then work through your list from Step 1 and swap the old address everywhere else. Keep your business name, address and phone number identical on the website and the profile. Consistency helps people (and Google) trust that they belong to the same business.</p>
+
+<h2>Step 5: Check that Google can find the new site</h2>
+<p>A brand new site takes time to appear in search. Setting up <a href="/blog/how-do-i-set-up-google-search-console-for-my-small-business-website/">Google Search Console</a> lets you submit the site and see whether it's been picked up. Expect days to weeks rather than hours. <a href="/blog/how-long-does-it-take-for-a-new-website-to-show-up-on-google/">How long a new website takes to show up on Google</a> explains the timing.</p>
+
+<h2>Things to avoid</h2>
+<ul>
+<li><strong>Don't leave the dead link in place.</strong> A broken link on your profile costs you enquiries from people who were ready to contact you.</li>
+<li><strong>Don't rush into a site you can't take with you.</strong> Ask who owns the domain, who owns the code and content, and what it costs to leave.</li>
+<li><strong>Don't remove your profile.</strong> The Google Business Profile itself is separate and still works. Only the free website add-on was shut down.</li>
+</ul>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you'd like a replacement without a big upfront cost, I build custom, hand-coded websites for Canadian small businesses for free. If you keep it, hosting and support are $9/month for the first 3 months, then $13/month (or $89/year), month-to-month, cancel any time, and you own the code. I can also help with a domain and with updating your Google profile. See the <a href="/plans">plans</a> if you're curious, and no pressure either way.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.seroundtable.com/google-business-profiles-websites-now-shut-down-36999.html">Search Engine Roundtable: Google Business Profiles Websites Now Shut Down</a>, quoting Google's help page</li>
+<li><a href="https://searchengineland.com/google-business-profile-websites-are-now-redirected-to-google-maps-438154">Search Engine Land: Google Business Profile websites are now redirected to Google Maps</a></li>
+</ul>
+`,
+  },
+  {
     slug: "someone-else-owns-my-google-business-profile-how-do-i-claim-it",
     title: "Someone Else Owns My Google Business Profile: How Do I Claim It?",
     description:
