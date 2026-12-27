@@ -2,6 +2,75 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-add-a-booking-button-to-my-google-business-profile",
+    title: "How Do I Add a Booking Button to My Google Business Profile?",
+    description:
+      "Add a booking button to your Google Business Profile in a few clicks: where to find it, what link to use, and how to hide a third-party booking provider.",
+    date: "2026-12-27",
+    excerpt:
+      "Google lets you add your own booking link to your Business Profile, and it shows up as a button in Search and Maps. Here are the steps and what to link to.",
+    body: `
+<p>You add a booking button by opening your Business Profile in Google Search or Maps, choosing <strong>Booking</strong>, then <strong>Add link</strong>, pasting the web address of your booking page and saving. The link then appears as a button on your profile in both Search and Maps. It takes a couple of minutes, but what you link to matters more than the clicks.</p>
+<p>I'm Jeremy, a web designer in Squamish. Plenty of owners tell me customers phone to ask "can I book online?" when a booking page already exists, just not where people are looking. Your Google profile is usually the first place they look.</p>
+
+<h2>Step by step</h2>
+<p>These are the steps from Google's help page for adding a booking link. You'll need to be signed in to the Google account that manages the profile (if you can't get in, see <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your Business Profile</a>).</p>
+<ol>
+<li>Search for "my business" on Google while signed in to open your profile.</li>
+<li>In Google Search, select <strong>Booking</strong>. In Google Maps, select <strong>Edit profile</strong>, then <strong>Booking</strong>.</li>
+<li>Select <strong>Add link</strong>. If you already have links, select <strong>Add another link</strong>.</li>
+<li>Enter the address (URL) you want the button to open.</li>
+<li>Select <strong>Save</strong>.</li>
+</ol>
+<p>Google's menus change from time to time, so if a label looks slightly different, look for the Booking section. For the general layout of the editor, see <a href="/blog/how-do-i-edit-my-google-business-profile/">how to edit your Business Profile</a>.</p>
+
+<h2>What should the link go to?</h2>
+<p>Send people to the page where they can actually finish booking, not your home page. If they land on a general page and have to hunt for the booking form, many will give up and move on.</p>
+<ul>
+<li><strong>A booking page on your own website.</strong> This keeps customers on a site you control, with your branding, your service list and your contact details around it.</li>
+<li><strong>A specific service's booking page,</strong> if you're a one-service business such as a single tour or a single class type.</li>
+<li><strong>A phone-friendly page.</strong> Most people tap this button on a phone, so check it on one before you save it.</li>
+</ul>
+<p>If you don't have a booking page yet, I cover the options in <a href="/blog/how-do-i-add-online-booking-to-my-small-business-website/">how to add online booking to your website</a>.</p>
+
+<h2>If you have more than one link</h2>
+<p>Google allows up to 10 links in each category. If you have more than one, open <strong>Booking</strong>, choose <strong>Set preferred link</strong>, pick the one you want and save. The preferred link shows at the top, marked "Business preferred". Use that for the link you most want people to use.</p>
+
+<h2>What if a third-party booking tool shows up on its own?</h2>
+<p>Google notes that third-party booking providers can appear on your profile automatically. If one is showing that you don't want, go back to <strong>Booking</strong> and switch that provider off, then confirm. You can switch it back on later. Your own links can be edited or removed at any time.</p>
+<p>Check this section now and then. It's easy to forget that a provider you tried once is still listed.</p>
+
+<h2>Things to know before you start</h2>
+<ul>
+<li>Local business links aren't available through the Business Profile API or spreadsheet upload, so each one has to be added by hand.</li>
+<li>Google's page doesn't list extra eligibility rules for adding your own link, but booking through a provider is handled separately, so check Google's provider resources if that's what you want.</li>
+<li>Test the button after saving. Search for your business, tap it, and go through the booking as a customer would.</li>
+<li>Make sure the booking page is on a secure address that loads quickly on a phone. If you're not sure, see <a href="/blog/why-is-my-website-slow-on-phones/">why websites are slow on phones</a>.</li>
+</ul>
+
+<h2>Tips to get more bookings from the button</h2>
+<ul>
+<li><strong>Match the wording.</strong> If the button says "Book" and the page says "Contact us", people hesitate. Use the same words on both.</li>
+<li><strong>Keep the form short.</strong> Name, phone, the service and a preferred time is usually plenty. Every extra field costs you a few people.</li>
+<li><strong>Show hours and the service area.</strong> Customers want to know you work in their town before they commit, so keep those details current on your profile and your page.</li>
+<li><strong>Confirm quickly.</strong> An automatic email or text saying "we got your request" reassures people, and a prompt personal reply keeps them from booking someone else.</li>
+<li><strong>Review it every season.</strong> If your services or prices change, update the booking page and check that the profile link still opens it.</li>
+</ul>
+<p>It's also worth looking at your profile as a customer on a phone, in daylight, with one thumb. If the button is easy to spot and the next page is clear, you've done the job.</p>
+
+<h2>When there's nothing to book yet</h2>
+<p>If you take quotes or consultations rather than fixed appointments, you may not need online booking at all. A clear contact or quote form can do the same job, and you can link to it from your profile's website field. The point is to give customers one obvious next step.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you don't have a booking page yet, I can build your website for free with online booking as an add-on, and set up your Google Business Profile so the two work together. You can see how it works on the <a href="/online-booking-website/">online booking website page</a> or look at the <a href="/add-ons/">add-ons</a>. It's month-to-month and you can cancel any time.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/6218037" rel="noopener" target="_blank">Google Business Profile Help: Add or edit booking links</a> (checked December 2026)</li>
+</ul>
+`,
+  },
+  {
     slug: "my-google-business-site-stopped-working-what-do-i-do",
     title: "My Google Business Website Stopped Working: What Now?",
     description:
