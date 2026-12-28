@@ -2,6 +2,78 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-remove-or-merge-a-duplicate-google-business-profile",
+    title: "How Do I Remove or Merge a Duplicate Google Business Profile?",
+    description:
+      "Two Google listings for one business? Here's how to tell which to keep, remove a duplicate you created, merge two on Maps, or claim one someone else made.",
+    date: "2026-12-28",
+    excerpt:
+      "If your business shows up twice on Google, you can usually remove the extra one or ask for a merge on Google Maps. Here's how to choose and what you could lose.",
+    body: `
+<p>If your business appears twice on Google, first decide which listing is the one you want to keep. Then either remove the extra profile you created yourself, or ask Google to merge the two by reporting a suggestion on Google Maps. Google says each business can have only one Business Profile, so the extra one is the problem, not a bonus.</p>
+<p>I'm Jeremy, a web designer in Squamish. Duplicates are common: someone sets up a profile years ago, forgets the login, and then a second one gets made. The good news is that Google has a clear process. The catch is that removing the wrong one can delete things you'd rather keep.</p>
+
+<h2>Why duplicates happen</h2>
+<p>Google's help page says a profile can be flagged as a duplicate for three reasons:</p>
+<ul>
+<li>A verified profile already exists for the same business.</li>
+<li>Multiple profiles share the same address.</li>
+<li>One business has several profiles for different services.</li>
+</ul>
+<p>A profile flagged this way doesn't show up in Search or Maps, which can be why your new listing seems to be missing.</p>
+
+<h2>Step 1: Decide which one to keep</h2>
+<p>Before you touch anything, search your business name and note every listing. Compare them on three things:</p>
+<ul>
+<li><strong>Reviews.</strong> Google says removing a profile deletes its content, so a listing with lots of reviews is usually the keeper.</li>
+<li><strong>Who controls it.</strong> Keep the one you can actually log in to and edit.</li>
+<li><strong>Accuracy.</strong> The right address, phone number and hours matter, but those are easy to fix on the one you keep.</li>
+</ul>
+
+<h2>Option A: Remove a duplicate you made by mistake</h2>
+<p>If you created a second profile for a business you already verified, Google says you can remove it without affecting your verified listing. Use Google's "Remove a Business Profile from your Google Account" instructions.</p>
+<p>One warning from Google: removing a profile deletes all of its content and removes its linked managers. Double-check that you've selected the extra profile, not the real one.</p>
+
+<h2>Option B: Merge two profiles on Google Maps</h2>
+<p>If both listings are the same business at the same place, you can ask for a merge. Google's steps point you to reporting a suggestion on Google Maps (the duplicate section of its Maps help). A few things to know:</p>
+<ul>
+<li>The profiles must represent the same business and should have the same information, so tidy up names and addresses first.</li>
+<li>Google reviews every merge request, so it isn't instant.</li>
+<li>Reviews are combined, but replies to reviews may be lost. If you've written careful replies, save a copy first.</li>
+</ul>
+
+<h2>Option C: Someone else owns the other listing</h2>
+<p>If the duplicate is verified and controlled by someone else, such as a former employee or a web company, request ownership. Google says the current owner has 3 days to respond:</p>
+<ul>
+<li><strong>Approved:</strong> you get an email and can manage it.</li>
+<li><strong>Denied:</strong> you can appeal, or suggest an edit to the business info on Maps.</li>
+<li><strong>No response after 3 days:</strong> you may be able to claim it, though Google notes that option isn't always available.</li>
+</ul>
+<p>If the profile exists but isn't verified, you can claim and verify it instead. I walk through that in <a href="/blog/someone-else-owns-my-google-business-profile-how-do-i-claim-it/">what to do when someone else owns your profile</a> and <a href="/blog/how-do-i-verify-my-google-business-profile/">how to verify your profile</a>.</p>
+
+<h2>When two listings are not duplicates</h2>
+<p>Sometimes Google gets it wrong. Two eligible, distinct businesses can each have a profile at the same address if they have different names and clearly different signage. That covers separate brands, rebranded businesses, departments inside another business and individual practitioners sharing a location. If yours was wrongly flagged, Google says to contact Business Profile support using its duplicate-business option. If both businesses serve customers in the same spot, you may need photos of permanent signage showing both.</p>
+
+<h2>Avoid creating duplicates in the first place</h2>
+<ul>
+<li><strong>Moved?</strong> Google says not to make a new profile. Edit the address on the existing one.</li>
+<li><strong>Offer several services?</strong> Don't make one profile per service. List them all on one profile; see <a href="/blog/how-do-i-add-services-to-my-google-business-profile/">how to add services</a>.</li>
+<li><strong>Not sure you already have one?</strong> Search before you create. If you can't find your login, <a href="/blog/how-do-i-edit-my-google-business-profile/">this guide to editing your profile</a> covers getting back in.</li>
+<li><strong>Hired someone to set it up?</strong> Ask which Google account owns it, and keep your own login as an owner.</li>
+</ul>
+<p>Also keep an eye on any listing that has been suspended, which is a different problem, covered in <a href="/blog/my-google-business-profile-was-suspended-what-do-i-do/">what to do if your profile was suspended</a>.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If untangling this sounds like a headache, I set up and clean up Google Business Profiles as part of the <a href="/add-ons/">add-ons</a>, and I build your website for free so your listing and site point to the same details. It's month-to-month and you can cancel any time. You can see the plans at <a href="/plans">/plans</a>.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/12756178" rel="noopener" target="_blank">Google Business Profile Help: Resolve duplicate profiles &amp; ownership issues</a> (checked December 2026)</li>
+<li><a href="https://support.google.com/business/answer/4669139" rel="noopener" target="_blank">Google Business Profile Help: Duplicate profiles</a> (checked December 2026)</li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-add-a-booking-button-to-my-google-business-profile",
     title: "How Do I Add a Booking Button to My Google Business Profile?",
     description:
