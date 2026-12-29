@@ -2,6 +2,72 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "do-i-need-a-cookie-banner-on-my-small-business-website-canada",
+    title: "Do I Need a Cookie Banner on My Business Website?",
+    description:
+      "Does a small Canadian business website need a cookie banner? A plain look at what the Privacy Commissioner says about cookies, tracking and consent.",
+    date: "2026-12-29",
+    excerpt:
+      "Whether you need a cookie banner depends on what your site actually does with visitors' information. Here's how to check, and what Canada's privacy regulator says about cookies and consent.",
+    body: `
+<p>The honest answer is: it depends on what your website does, not on a rule that says every site needs a pop-up. If your site only shows information and uses nothing but the cookies needed to work, a banner may not add much. If you run ad tracking or similar tools, Canada's privacy regulator expects people to be told clearly and to have a real way to say no. I'm a web designer, not a lawyer, so use this as a plain-language starting point and check the official sources at the end.</p>
+<p>I'm Jeremy, a web designer in Squamish. Plenty of small business owners have asked me about this after seeing banners on big sites, so here's how I'd think it through.</p>
+
+<h2>First, what is a cookie?</h2>
+<p>A cookie is a small file a website stores in a visitor's browser. Some are needed for the site to work, such as remembering what's in a shopping cart. Others are used to measure traffic or to follow people around the web so they can be shown ads.</p>
+<p>Not every cookie is the same, and that's the key point. The privacy question is mostly about what you collect and why, not about the word "cookie" itself.</p>
+
+<h2>What Canada's privacy regulator says</h2>
+<p>The Office of the Privacy Commissioner of Canada (OPC) has a policy position on online behavioural advertising, which covers tracking people's browsing to target ads. A few points from it:</p>
+<ul>
+<li>It says information used for online behavioural advertising will generally constitute personal information, because there is a serious possibility of identifying the person.</li>
+<li>It says "opt-out" consent may be reasonable when people are told the purposes clearly (not buried in a privacy policy), told at or before collection, and can easily opt out. The opt-out should take effect immediately and last, and the information collected should be limited, as far as practicable, to non-sensitive information.</li>
+<li>It says organizations should not use tracking that people can't decline, and names zombie cookies, super cookies and device fingerprinting as examples.</li>
+<li>As a best practice, it says to avoid tracking children, and tracking on websites aimed at children.</li>
+</ul>
+<p>Notice what that means for a typical small business: the strongest language is about advertising and tracking, not about a plain brochure-style website.</p>
+
+<h2>A quick way to check your own site</h2>
+<p>Ask yourself these questions:</p>
+<ul>
+<li><strong>Do I run ads that follow visitors around (retargeting)?</strong> If so, tell people clearly and give them an easy way to opt out.</li>
+<li><strong>Do I use analytics?</strong> Find out what your tool collects and whether it sets cookies. Check your tool's own documentation.</li>
+<li><strong>Do I use a Facebook pixel, a live chat widget or embedded videos?</strong> Third-party tools can set their own cookies, so list them.</li>
+<li><strong>Do I collect names or emails through forms?</strong> That's personal information even without cookies. See my post on <a href="/blog/do-i-need-a-privacy-policy-on-my-small-business-website-canada/">privacy policies for small business sites</a>.</li>
+</ul>
+<p>If you answered no to all of them, your site is probably collecting very little. If you answered yes to any, write down which tool, what it collects and why. That list becomes the backbone of your privacy information.</p>
+
+<h2>Cookies are only part of the story</h2>
+<p>The OPC's tips for online privacy policies include a heading that says it's about more than cookies. The OPC says that while it's advisable to explain how cookies and similar technologies may be used on your site, you shouldn't stop there. People want to know how their information is automatically collected, for example through cookies and IP addresses. So the policy matters even when no banner is needed.</p>
+<p>The OPC's other tips are practical too: make the policy about your own business, be specific, use plain language, make it easy to find, and update it regularly.</p>
+
+<h2>If you do use a banner, make it honest</h2>
+<ul>
+<li><strong>Say what's happening.</strong> "We use cookies to measure visits and show relevant ads" is clearer than "We value your privacy."</li>
+<li><strong>Make "no" as easy as "yes."</strong> A decline button that is hidden or hard to find defeats the purpose.</li>
+<li><strong>Don't load the tracking first.</strong> If someone says no, the tracking tool shouldn't run.</li>
+<li><strong>Link your privacy policy</strong> from the banner and from your footer.</li>
+</ul>
+
+<h2>The simplest approach for most small sites</h2>
+<p>The easiest way to stay out of trouble is to collect less. Many small business owners don't need ad retargeting, a stack of plugins and three analytics tools. Fewer third-party tools means fewer cookies, a shorter policy and a faster site (which helps on phones too: see <a href="/blog/why-is-my-website-slow-on-phones/">why websites are slow on phones</a>).</p>
+<p>A few things worth noting:</p>
+<ul>
+<li>Different provinces and customers in other countries can bring different rules. Quebec, for example, has its own law, and if you sell to people outside Canada, other laws may apply. Check official sources or get proper advice.</li>
+<li>Rules can change. The OPC's policy position is from 2011 and is still the main cookie-related guidance I could find on its site, so look for updates before you rely on anything here.</li>
+</ul>
+
+<h2>How I can help</h2>
+<p>When I build a site for a small business, I keep the number of third-party tools down to what you actually need, and I can help you work out where privacy information belongs. If you're curious, you can see <a href="/plans">how the free website works</a>. It's month-to-month, cancel any time, and you see the site before you pay anything. For legal questions, a lawyer or the regulator is the right place to ask.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://priv.gc.ca/en/privacy-topics/advertising-and-marketing/behaviouraltargeted-advertising/gl_ba_1112/">Office of the Privacy Commissioner of Canada: Guidelines on privacy and online behavioural advertising</a></li>
+<li><a href="https://www.priv.gc.ca/en/privacy-topics/collecting-personal-information/02_05_d_56_tips2/">Office of the Privacy Commissioner of Canada: Ten tips for a better online privacy policy</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-remove-or-merge-a-duplicate-google-business-profile",
     title: "How Do I Remove or Merge a Duplicate Google Business Profile?",
     description:
