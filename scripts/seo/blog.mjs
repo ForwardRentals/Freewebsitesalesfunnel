@@ -2,6 +2,71 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-set-my-service-area-on-google-business-profile",
+    title: "How Do I Set My Service Area on Google Business Profile?",
+    description:
+      "How to set or change the service areas on your Google Business Profile: the 20-area limit, the two-hour guideline, why radius no longer works, and how to edit.",
+    date: "2026-12-30",
+    excerpt:
+      "You can list up to 20 cities, postal codes or other areas, kept within roughly two hours' drive of your base. Here's how to set it up and what to avoid.",
+    body: `
+<p>On Google Business Profile, you set your service area by going to Edit profile, then Location, then Edit next to "Service area". You can add up to 20 cities, postal codes or other areas, and the whole area should stay within about two hours' driving time of your business. You can't draw a radius any more. That's what Google's own help page says, and it's what I'd follow.</p>
+<p>I'm Jeremy, a web designer in Squamish. A lot of the trades, cleaners and mobile businesses I talk to travel to their customers, so this setting matters more to them than almost anything else on their profile.</p>
+
+<h2>What a service area actually is</h2>
+<p>A service area tells Google, and your customers, which places you travel to. A plumber based in Squamish who also works in Whistler and Pemberton would list those towns. It helps people decide whether to call you before they've even opened your website.</p>
+<p>It's different from your address. If you don't serve customers at your business address, Google's help page says to remove the address from your profile (I walk through that in <a href="/blog/can-i-hide-my-home-address-on-google-business-profile/">Can I Hide My Home Address on Google Business Profile?</a>). If you do serve customers at a storefront and also travel, you can show both, which Google calls a hybrid business.</p>
+
+<h2>How to set or change it</h2>
+<ol>
+<li>Sign in and go to your Business Profile (search your business name while signed in, or use the Google Maps app).</li>
+<li>Select <strong>Edit profile</strong>, then <strong>Location</strong>.</li>
+<li>Next to <strong>Service area</strong>, select <strong>Edit</strong>.</li>
+<li>Choose a suggested area or type your own.</li>
+<li>Select <strong>Save</strong>.</li>
+</ol>
+<p>To remove an area, follow the same steps, take it out of "Selected service areas" and save. Google says approved edits may take up to 48 hours to show on your profile, so don't panic if nothing changes right away.</p>
+
+<h2>The rules to know</h2>
+<ul>
+<li><strong>Up to 20 areas.</strong> They can be cities, postal codes or other named areas.</li>
+<li><strong>About two hours of driving.</strong> Google says the boundaries shouldn't be more than about two hours of driving time from your base.</li>
+<li><strong>No radius.</strong> You can't define your area as a distance around your business. If you set one years ago, Google says you can't edit it and need to redefine the area by city, postal code or another area.</li>
+<li><strong>Removing every area needs a storefront.</strong> Google says removing all service areas requires a storefront business with its address on the profile.</li>
+<li><strong>Some businesses must keep a storefront.</strong> Google notes that age-restricted businesses, such as those selling alcohol, cannabis or weapons, must have a physical storefront.</li>
+</ul>
+
+<h2>Which areas should you list?</h2>
+<p>List the places you genuinely want to work in and would actually drive to. A few practical thoughts:</p>
+<ul>
+<li><strong>Start with home base and the next closest towns.</strong> If you're in Squamish, that might mean Squamish, Whistler, Pemberton and North Vancouver. Check the real drive time before you add anything.</li>
+<li><strong>Don't pad the list.</strong> Listing 20 places you never visit won't win you jobs. It just brings enquiries you'll have to turn down.</li>
+<li><strong>Don't list somewhere far away to look bigger.</strong> Google's guideline is about two hours, and misleading details can put a profile at risk of suspension. If that ever happens, see <a href="/blog/my-google-business-profile-was-suspended-what-do-i-do/">My Google Business Profile Was Suspended: What Now?</a></li>
+<li><strong>Don't expect a ranking boost.</strong> Adding areas describes where you work. It doesn't guarantee you'll show up first there. Distance and other factors still play a part, as I explain in <a href="/blog/how-does-google-decide-who-shows-up-near-me-searches/">how Google decides who shows up in "near me" searches</a>.</li>
+</ul>
+
+<h2>Match your website to your profile</h2>
+<p>Your service area works best when your website says the same thing. If your profile lists Squamish, Whistler and Pemberton, your site should say so in plain words, ideally with a short section for each town you really work in. That consistency is good for customers, and it helps Google understand your business.</p>
+<p>Keep those pages honest and useful: the kinds of jobs you do there, how to reach you, and anything locals would want to know. A page that just repeats the town name over and over doesn't help anyone.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Leaving your home address public when you don't see customers there.</li>
+<li>Forgetting to update the area after expanding or cutting back.</li>
+<li>Using a radius that was set years ago, then wondering why it can't be edited.</li>
+<li>Saying one thing on Google and another on your website or Facebook page.</li>
+</ul>
+
+<h2>How I can help</h2>
+<p>I build custom, hand-coded websites for Canadian small businesses for free, with a page for each area you serve if that suits you. If you keep the site, hosting and support are $9/month for the first three months, then $13/month (or $89/year), month-to-month, cancel any time, and you own the code. I can also look after your Google profile as part of the <a href="/add-ons/">add-ons</a>. You can see the details on the <a href="/plans">plans page</a>, and there's no pressure if you just want to ask a question.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/9157481">Google Business Profile Help: Manage your service areas</a></li>
+</ul>
+`,
+  },
+  {
     slug: "do-i-need-a-cookie-banner-on-my-small-business-website-canada",
     title: "Do I Need a Cookie Banner on My Business Website?",
     description:
