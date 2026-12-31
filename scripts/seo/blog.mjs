@@ -2,6 +2,84 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-change-my-business-name-on-google-business-profile",
+    title: "How Do I Change My Business Name on Google Business Profile?",
+    description:
+      "How to change your business name on Google Business Profile: the steps, why Google wants your real-world name, what not to add, and when you may need to re-verify.",
+    date: "2026-12-31",
+    excerpt:
+      "Edit your profile, change the name, save and wait for Google to review it. The name has to match your real signage and branding, with no keywords or taglines added.",
+    body: `
+<p>To change your business name on Google, sign in to the Google Account that manages your profile, search your business name, select Edit profile, change the name and select Save. Google reviews the change before it goes live, and if your profile was already verified you might need to verify it again. The name you enter has to match what's on your real signage and branding.</p>
+<p>I'm Jeremy, a web designer in Squamish. Rebrands, new partners and "we should add 'Plumbing' to the name so we rank better" come up often, so here's what Google's help pages actually say.</p>
+
+<h2>How to change the name</h2>
+<ol>
+<li>Sign in to the Google Account linked to your Business Profile.</li>
+<li>Search for your business name on Google, or open the Google Maps app and tap <strong>Business</strong>.</li>
+<li>Select <strong>Edit profile</strong>.</li>
+<li>Change the business name.</li>
+<li>Select <strong>Save</strong>.</li>
+</ol>
+<p>Google says some businesses might need to verify their profile first before making changes. If you haven't verified yet, see <a href="/blog/how-do-i-verify-my-google-business-profile/">How Do I Verify My Google Business Profile?</a> The general editing steps are in <a href="/blog/how-do-i-edit-my-google-business-profile/">How Do I Edit My Google Business Profile?</a></p>
+
+<h2>What name should you use?</h2>
+<p>Google's guidelines say your name should reflect your business's real-world name, as used consistently on your storefront, website, stationery and how customers know you. So the cleanest approach is to make the real world match first: update your sign, invoices, business cards and website, then update the profile to the same name.</p>
+
+<h2>What not to put in the name</h2>
+<p>Google's guidelines list things that aren't allowed in a business name. A few that come up a lot:</p>
+<ul>
+<li><strong>Marketing taglines</strong>, such as "Bank Name, Most Convenient Bank".</li>
+<li><strong>Business hours</strong>, such as "Open 24 hours".</li>
+<li><strong>Phone numbers or website addresses.</strong></li>
+<li><strong>Service or product details</strong> that aren't part of your actual name.</li>
+<li><strong>Location details</strong> in brackets or after a dash.</li>
+<li><strong>All capitals</strong>, unless it's a genuine part of the brand.</li>
+<li><strong>Store codes and trademark symbols.</strong></li>
+</ul>
+<p>Legal terms like "Inc." or special characters are only okay when you have real-world proof, such as signage or invoices that use them.</p>
+<p>Google also says that including unnecessary information in your business name isn't permitted and could result in your profile being suspended. That's the main reason I'd steer you away from stuffing "Squamish Plumber Emergency 24/7" into a name that's really "Smith Mechanical". If you're curious what happens next if a profile does get suspended, I wrote <a href="/blog/my-google-business-profile-was-suspended-what-do-i-do/">My Google Business Profile Was Suspended: What Now?</a></p>
+
+<h2>What if my business has a new name?</h2>
+<p>If you've genuinely rebranded or changed owners, update everything together so Google sees consistent information:</p>
+<ul>
+<li>Your sign, vehicle lettering, invoices and business cards.</li>
+<li>Your website, including the footer, contact page and page titles.</li>
+<li>Your Facebook, Instagram, Apple Maps and Bing listings.</li>
+<li>Your business registration, handled through the right official channels (I can't advise on that part).</li>
+</ul>
+<p>Keep a photo of your new signage handy in case Google asks for proof.</p>
+
+<h2>What to expect after you save</h2>
+<ul>
+<li><strong>A review period.</strong> Google says changes are reviewed before they go live and gives no set timeline. You can follow progress with the "Check your edit status" link in the help page.</li>
+<li><strong>Possible re-verification.</strong> Google says that if you change your name after it's verified, you might need to verify again.</li>
+<li><strong>Old name hanging around.</strong> Directories and other sites may keep showing your old name for a while, so check them and update where you can.</li>
+</ul>
+
+<h2>A quick checklist before you hit Save</h2>
+<ul>
+<li>Does the new name match your sign, invoices and website exactly, including spelling and punctuation?</li>
+<li>Have you removed any tagline, phone number, hours or city that isn't part of the real name?</li>
+<li>Do you have a photo of your signage or an invoice with the name, in case Google asks?</li>
+<li>Can you receive the verification code at your listed address or phone if Google asks you to verify again?</li>
+</ul>
+<p>If you can answer yes to all four, the change usually goes smoothly. If Google rejects it, check the wording against the guidelines above, adjust and submit again rather than repeating the same edit.</p>
+
+<h2>Does the name help you rank?</h2>
+<p>People often ask me whether to put the service in the name. I'd rather you spend that effort on things that are allowed: choosing the right categories (see <a href="/blog/how-do-i-choose-google-business-profile-categories/">How Do I Choose Google Business Profile Categories?</a>), adding your services, collecting genuine reviews and keeping your website clear and fast. Those are the same basics in my <a href="/blog/local-seo-checklist-small-business-bc/">local SEO checklist</a>. The risk of a suspension isn't worth a small nudge.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you're rebranding, your website probably needs the new name too. I build Canadian small businesses a custom, hand-coded website for free. You see it finished before paying anything, and it's $9/month (then $13/month after three months, or $89/year), month-to-month, cancel any time, only if you keep it. You own the code. I can also help with Google Business Profile setup if you'd like a hand. There's more on the <a href="/add-ons/">add-ons</a> page.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/business/answer/3039617" rel="noopener" target="_blank">Google Business Profile Help: Edit your business information</a></li>
+<li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google Business Profile Help: Guidelines for representing your business</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-set-my-service-area-on-google-business-profile",
     title: "How Do I Set My Service Area on Google Business Profile?",
     description:
