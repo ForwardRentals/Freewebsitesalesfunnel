@@ -2,6 +2,69 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-find-out-who-owns-my-business-domain-name",
+    title: "How Do I Find Out Who Owns My Business's Domain Name?",
+    description:
+      "Not sure whose name your domain is registered in? Here's how to look it up, what .ca privacy hides, and how to get your domain into your own hands.",
+    date: "2027-01-01",
+    excerpt:
+      "Your web designer or a cousin may have registered your domain years ago. Here's how to check who the registrar is, who the registrant is, and what to do if it isn't you.",
+    body: `
+<p>To find out who owns your domain, run it through a WHOIS or RDAP lookup, such as ICANN's free lookup tool. It will show you the registrar (the company that holds the registration) and the key dates. The owner's name and email are often hidden, so the quickest way to confirm it's you is to log in to the registrar account. If you can't, you need to sort that out soon, because whoever controls the registration controls your website address and your email.</p>
+<p>I'm Jeremy, a web designer in Squamish, BC. I see this a lot: a business owner's domain was registered years ago by a previous designer, a nephew or an agency, and nobody remembers the login. Here's how to untangle it.</p>
+
+<h2>Step 1: Look up the domain</h2>
+<p>Go to <a href="https://lookup.icann.org/" rel="noopener" target="_blank">ICANN Lookup</a> and type in your domain (for example, yourbusiness.ca). The record shows the registrar, the dates the domain was created and when it expires, its status and its nameservers. The registrar is the most useful piece: it tells you which company to contact or log in to.</p>
+<p>Nameservers tell you where the domain is pointed, which is often your web host or website builder. That's different from the registrar, which is a common source of confusion. If the difference isn't clear, read <a href="/blog/whats-the-difference-between-a-domain-name-and-web-hosting/">Domain Name vs Web Hosting</a> first.</p>
+
+<h2>Step 2: Expect the owner's details to be hidden</h2>
+<p>Don't be alarmed if your name isn't shown. For most international domains (.com, .net and similar), registrars publish only a limited subset of registration data under ICANN's current policy, so the owner's contact details are usually redacted.</p>
+<p>For .ca domains, CIRA (the Canadian Internet Registration Authority) has hidden the contact details of registrants who are individuals from public WHOIS since 2008, according to CIRA's own guidance. If you want to reach a hidden registrant, CIRA's lookup points you to a message form that passes your note along without revealing their details. So a blank or private record doesn't mean anything is wrong.</p>
+
+<h2>Step 3: Figure out who has the login</h2>
+<p>The lookup tells you the registrar. Now you need the account. Try these in order:</p>
+<ul>
+<li><strong>Search your own email</strong> for the registrar's name, "domain", "renewal" or "invoice". Renewal notices usually go to whoever registered it.</li>
+<li><strong>Check your card statements</strong> for annual charges from a registrar. Domains typically renew yearly.</li>
+<li><strong>Ask whoever built your site.</strong> A designer may have registered it under their own account, which is quite common. Ask them plainly which account it's in, and whether they'll transfer it to you.</li>
+<li><strong>Use the registrar's "forgot password" option</strong> with the email you think was used.</li>
+<li><strong>Contact the registrar's support</strong> if you're the rightful owner but the email address is gone. Expect them to ask for proof that you run the business.</li>
+</ul>
+
+<h2>Step 4: Make sure it's in your name</h2>
+<p>Once you're in the account, check three things:</p>
+<ul>
+<li><strong>The registrant is your business</strong> (or you), not a designer, agency or former employee.</li>
+<li><strong>The contact email is one you control</strong> and check, ideally not tied to a person who may leave.</li>
+<li><strong>The expiry date and auto-renew</strong> are set so you don't lose the name by accident.</li>
+</ul>
+<p>If the domain is registered to someone else, ask them to change the registrant or to transfer it. How that works varies by registrar, so follow their instructions. If you decide to move it to a different company altogether, I've written a walkthrough: <a href="/blog/how-do-i-transfer-my-domain-name-to-a-new-provider-canada/">How Do I Transfer My Domain Name to a New Provider?</a></p>
+
+<h2>Why this matters more than it seems</h2>
+<p>Your domain is the address of your website and usually of your business email. If it expires or belongs to someone who has moved on, you can lose both. That can mean missed customer emails, a site that disappears and a scramble to get it back. Checking takes ten minutes and is worth doing once a year.</p>
+<p>It's also worth confirming which extension you own. If you only hold the .com, or only the .ca, someone else could register the other. My post on <a href="/blog/should-i-get-a-dot-ca-or-dot-com-domain-for-my-canadian-business/">.ca or .com for a Canadian business</a> covers how to think about that.</p>
+
+<h2>A quick checklist</h2>
+<ul>
+<li>Look up your domain and note the registrar and expiry date</li>
+<li>Find the registrar login, or start the recovery process</li>
+<li>Confirm the registrant is your business, not a third party</li>
+<li>Use a contact email you'll still have in five years</li>
+<li>Turn on auto-renew and add the expiry date to your calendar</li>
+<li>Store the login in a password manager, not one person's head</li>
+</ul>
+
+<h2>How FreeSite Company can help</h2>
+<p>I build Canadian small businesses a custom, hand-coded website for free. If you keep it, it's $9/month for the first three months, then $13/month (or $89/year), month-to-month, cancel any time, and you own the code. Your domain should be just as clearly yours: I can register one for you in your name for $18/year, and you can check what's available with the <a href="/domains">domain search</a>. Details on <a href="/domain-hosting/">domains and hosting</a> are there if you'd like them. If you're stuck tracking down an old domain, feel free to ask and I'll point you in the right direction.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://lookup.icann.org/" rel="noopener" target="_blank">ICANN Lookup</a></li>
+<li><a href="https://www.cira.ca/en/resources/news/domains/domain-registration-tips-cira-whois-privacy/" rel="noopener" target="_blank">CIRA: WHOIS and .CA domain privacy, frequently asked questions</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-change-my-business-name-on-google-business-profile",
     title: "How Do I Change My Business Name on Google Business Profile?",
     description:
