@@ -2,6 +2,85 @@
 // Keep claims honest: no invented stats, testimonials or client numbers.
 export const posts = [
   {
+    slug: "how-do-i-set-up-google-analytics-for-my-small-business-website",
+    title: "How Do I Set Up Google Analytics for My Small Business Site?",
+    description:
+      "A plain guide to setting up Google Analytics 4 on a small business website: create the property, add the tag, check it works and track the actions that matter.",
+    date: "2027-01-02",
+    excerpt:
+      "Google Analytics 4 is free and shows how many people visit your site and what they do. Here's how to set it up, check it's working, and track enquiries.",
+    body: `
+<p>To set up Google Analytics, create a free Google Analytics 4 property, add a web data stream for your website, then paste the Measurement ID (it starts with "G-") or the Google tag into your site. Google says data collection can take up to 30 minutes to begin, and the Realtime report will confirm it's working.</p>
+<p>I'm Jeremy, a web designer in Squamish, BC. Many owners tell me they have no idea how many people visit their site or whether the contact form is being used. Analytics answers that, and the basic setup is quick.</p>
+
+<h2>Step 1: Create your account and property</h2>
+<p>Go to analytics.google.com and choose Start Measuring, signing in with a Google account your business controls. Use an account tied to the business, not a past employee's or a web designer's personal one, so you never lose access. Google will ask you to enter:</p>
+<ul>
+<li>A property name (your business name works)</li>
+<li>Your reporting time zone and currency</li>
+<li>Your industry and business size</li>
+<li>How you plan to use Analytics</li>
+</ul>
+
+<h2>Step 2: Add a web data stream</h2>
+<p>In Admin, open Data streams under Data collection and modification, choose Add stream, then Web. Enter your website address and a name for the stream. Google recommends keeping enhanced measurement turned on.</p>
+<p>Open the stream afterwards and copy the Measurement ID from the stream details. It begins with "G-".</p>
+
+<h2>Step 3: Put the tag on your website</h2>
+<p>Google lists a few ways to install it, depending on how your site is built:</p>
+<ul>
+<li><strong>A website builder or CMS with a Google tag field:</strong> paste the Measurement ID into that field.</li>
+<li><strong>A builder with custom HTML:</strong> paste the full Google tag snippet there.</li>
+<li><strong>A hand-coded site:</strong> the snippet goes immediately after the opening head tag on every page.</li>
+<li><strong>Google Tag Manager:</strong> add the Google Analytics configuration tag.</li>
+</ul>
+<p>If a web designer runs your site, just send them the Measurement ID and ask them to add it. Don't hand over your Google login.</p>
+
+<h2>Step 4: Check that it's working</h2>
+<p>Open your website in one browser tab and the Realtime report in Analytics in another. Click around your own site. You should see yourself appear. Remember that Google says it can take up to 30 minutes for data collection to begin, so give it a little time before worrying.</p>
+
+<h2>What you get automatically</h2>
+<p>With enhanced measurement on, Google collects these without extra work:</p>
+<ul>
+<li>Page views</li>
+<li>Scrolls (the first time someone reaches the bottom of a page)</li>
+<li>Clicks on links that take people to other websites</li>
+<li>Site searches</li>
+<li>Embedded YouTube video engagement</li>
+<li>File downloads such as PDFs</li>
+<li>Form interactions: when someone starts and when they submit a form</li>
+</ul>
+<p>That's already enough to see which pages people read and whether anyone is sending your contact form.</p>
+
+<h2>Step 5: Mark the actions that matter</h2>
+<p>GA4 calls an important action a "key event". Any event you collect can be marked as one: in Admin, open the Key events page and mark the event you care about. For a small business, good candidates are a form submission, a booking, or a click on a phone number or email link (the phone and email clicks may need extra setup by whoever looks after your site).</p>
+<p>Without key events you'll see traffic. With them you'll see whether that traffic turns into enquiries.</p>
+
+<h2>What to look at each month</h2>
+<ul>
+<li><strong>Which pages get visited most.</strong> Those are the ones worth keeping sharp.</li>
+<li><strong>Where visitors come from.</strong> Google search, social media, your Google Business Profile or direct visits.</li>
+<li><strong>How many enquiries came through.</strong> Compare with your own records.</li>
+</ul>
+<p>Analytics won't show everyone, and it is different from what Google shows on your business listing. For that, see <a href="/blog/how-do-i-see-how-many-people-found-my-business-on-google/">how to see how many people found you on Google</a>. To see which searches bring people to your site, use Search Console instead: <a href="/blog/how-do-i-set-up-google-search-console-for-my-small-business-website/">how to set up Google Search Console</a>.</p>
+
+<h2>A note on privacy</h2>
+<p>Analytics collects information about visitors, so it belongs in your privacy information. Read <a href="/blog/do-i-need-a-cookie-banner-on-my-small-business-website-canada/">whether you need a cookie banner</a> and <a href="/blog/do-i-need-a-privacy-policy-on-my-small-business-website-canada/">whether you need a privacy policy</a>, and check official sources if you're unsure. I'm a web designer, not a lawyer.</p>
+<p>Data retention is a setting too. Google says standard properties can keep event data for 2 months or 14 months, so check your data retention setting if you want to look back over longer periods.</p>
+
+<h2>How FreeSite Company can help</h2>
+<p>If you'd like a website where this is set up properly from day one, I build custom, hand-coded websites for Canadian small businesses for free. You pay only if you keep it: $9/month for the first 3 months, then $13/month, or $89/year, month-to-month, cancel any time. You can see <a href="/plans">how the plans work</a>, and you own the code.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://support.google.com/analytics/answer/9304153">Google Analytics Help: Set up Analytics for a website and/or app</a></li>
+<li><a href="https://support.google.com/analytics/answer/9216061">Google Analytics Help: Enhanced measurement events</a></li>
+<li><a href="https://support.google.com/analytics/answer/9355848">Google Analytics Help: Key events</a></li>
+<li><a href="https://support.google.com/analytics/answer/7667196">Google Analytics Help: Data retention</a></li>
+</ul>
+`,
+  },
+  {
     slug: "how-do-i-find-out-who-owns-my-business-domain-name",
     title: "How Do I Find Out Who Owns My Business's Domain Name?",
     description:
